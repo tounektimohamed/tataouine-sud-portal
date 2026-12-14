@@ -1,0 +1,22 @@
+FROM node:22-alpine AS base
+WORKDIR /app
+
+COPY package.json package-lock.json* tsconfig.base.json ./
+COPY packages/shared/package.json packages/shared/
+COPY packages/db/package.json packages/db/
+COPY packages/mcp-cms/package.json packages/mcp-cms/
+COPY apps/api/package.json apps/api/
+
+RUN npm ci --workspace=@tataouine/shared --workspace=@tataouine/db --workspace=@tataouine/mcp-cms --workspace=@tataouine/api --include-workspace-root
+
+COPY packages/shared packages/shared
+COPY packages/db packages/db
+COPY packages/mcp-cms packages/mcp-cms
+COPY apps/api apps/api
+
+RUN npx prisma generate --schema=packages/db/prisma/schema.prisma && \
+    npm run build:packages && \
+    npm --workspace=@tataouine/api run build
+
+EXPOSE 4000
+CMD ["node", "apps/api/dist/server.js"]

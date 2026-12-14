@@ -1,0 +1,27 @@
+{
+  "name": "tataouine-sud-portal",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "db:local": "node packages/db/dist/local-pg.js",
+    "db:generate": "npm --workspace=@tataouine/db run generate",
+    "db:push": "npm --workspace=@tataouine/db run push",
+    "db:seed": "npm --workspace=@tataouine/db run seed",
+    "db:import-pnud": "npm --workspace=@tataouine/db run import:pnud",
+    "build:packages": "npm --workspace=@tataouine/shared run build && npm --workspace=@tataouine/db run build && npm --workspace=@tataouine/mcp-cms run build",
+    "build:all": "npm run build:packages && npm --workspace=@tataouine/api run build && npm --workspace=@tataouine/web run build",
+    "dev:api": "npm --workspace=@tataouine/api run dev",
+    "dev:web": "npm --workspace=@tataouine/web run dev",
+    "test:api": "npm --workspace=@tataouine/api run test",
+    "test:e2e": "node tests/e2e-full.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

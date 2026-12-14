@@ -1,0 +1,759 @@
+{
+  "pageBlocks": [
+    {
+      "id": "cmxnr382l0046vn6ocx370nc4",
+      "page": "home",
+      "pageTitle": {
+        "ar": "بلدية تطاوين الجنوبية - البوابة الرسمية",
+        "en": "Municipality of Tataouine South — Official Portal",
+        "fr": "Commune de Tataouine Sud — Portail Officiel"
+      },
+      "type": "KPI_PRESENTATION",
+      "sectionKey": "presentation_kpis",
+      "contentJson": {
+        "kpis": [
+          {
+            "key": "creation_year",
+            "icon": "Landmark",
+            "label": {
+              "ar": "سنة التأسيس",
+              "en": "Year established",
+              "fr": "Année de création"
+            },
+            "value": "2016"
+          },
+          {
+            "key": "area_km2",
+            "icon": "Map",
+            "label": {
+              "ar": "المساحة (كم²)",
+              "en": "Area (km²)",
+              "fr": "Superficie km²"
+            },
+            "value": "1 864 km²"
+          },
+          {
+            "key": "housing_count",
+            "icon": "Building2",
+            "label": {
+              "ar": "عدد المساكن",
+              "en": "Housing units",
+              "fr": "Nombre de logements"
+            },
+            "value": "[À_COMPLÉTER_TATAOUINE_SUD]"
+          },
+          {
+            "key": "population",
+            "icon": "Users",
+            "label": {
+              "ar": "عدد السكان (2024)",
+              "en": "Population (2024)",
+              "fr": "Nombre d'habitants (2024)"
+            },
+            "value": "7 485"
+          }
+        ],
+        "title": {
+          "ar": "بلدية تطاوين الجنوبية في خدمة المواطن والتنمية المحلية",
+          "en": "Municipality of Tataouine South, serving citizens and local development",
+          "fr": "Commune de Tataouine Sud, au service du citoyen et du développement"
+        },
+        "ctaHref": "/municipality/presentation/history",
+        "ctaLabel": {
+          "ar": "تاريخ المدينة",
+          "en": "History of the city",
+          "fr": "Histoire de la ville"
+        },
+        "description": {
+          "ar": "تم إحداث بلدية تطاوين الجنوبية بمقتضى الأمر الحكومي عدد 601 لسنة 2016 المؤرخ في 26 ماي 2016 وتضم 07 عمادات: المسرب، الدويرات، بئر ثلاثين، رأس الوادي، شنني القديمة، شنني الجديدة وتونكت-بني بركة.",
+          "en": "Established by Government Decree No. 601 of 26 May 2016, Tataouine South comprises 7 imadats across 1,864 km² [Traduction à valider].",
+          "fr": "Créée par le décret gouvernemental n° 601 du 26 mai 2016, la Commune de Tataouine Sud regroupe 7 imadats : El Masreb, Douiret, Bir Thlathine, Ras El Oued, Chenini Ancienne, Chenini Nouvelle et Tonket-Beni Barka."
+        }
+      }
+    },
+    {
+      "id": "cmxnr383v004cvn6o3mificgh",
+      "page": "home",
+      "pageTitle": {
+        "ar": "بلدية تطاوين الجنوبية - البوابة الرسمية",
+        "en": "Municipality of Tataouine South — Official Portal",
+        "fr": "Commune de Tataouine Sud — Portail Officiel"
+      },
+      "type": "SPACES_MOBILE_BANNER",
+      "sectionKey": "spaces_mobile",
+      "contentJson": {
+        "spaces": [
+          {
+            "href": "/femmes",
+            "icon": "Sparkles",
+            "title": {
+              "ar": "فضاء المرأة المنتجة",
+              "en": "Women Entrepreneurs",
+              "fr": "Espace Femmes Entrepreneures"
+            },
+            "description": {
+              "ar": "دليل المنتجات والأنشطة النسائية بالبلدية",
+              "en": "Directory of women-led products and know-how",
+              "fr": "Annuaire des produits et savoir-faire des femmes entrepreneures"
+            }
+          },
+          {
+            "href": "/news/announcements",
+            "icon": "UsersRound",
+            "title": {
+              "ar": "فضاء الجمعيات",
+              "en": "Associations Space",
+              "fr": "Espace Associations"
+            },
+            "description": {
+              "ar": "الشراكة مع المجتمع المدني",
+              "en": "Civil society partnership",
+              "fr": "Partenariat avec la société civile"
+            }
+          },
+          {
+            "href": "/services/complaints",
+            "icon": "Sparkles",
+            "title": {
+              "ar": "فضاء النظافة",
+              "en": "Cleanliness Space",
+              "fr": "Espace Propreté"
+            },
+            "description": {
+              "ar": "العناية بالمحيط ونظافة الأحياء",
+              "en": "Urban hygiene & environment",
+              "fr": "Salubrité publique et cadre de vie"
+            }
+          },
+          {
+            "href": "/news/announcements",
+            "icon": "FileSpreadsheet",
+            "title": {
+              "ar": "طلبات العروض والبلاغات",
+              "en": "Tenders & Notices",
+              "fr": "Appels d'offres & Annonces"
+            },
+            "description": {
+              "ar": "الصفقات العمومية والمناظرات",
+              "en": "Public tenders & competitions",
+              "fr": "Marchés publics et concours"
+            }
+          },
+          {
+            "href": "/services/complaints",
+            "icon": "MessageSquarePlus",
+            "title": {
+              "ar": "تقديم شكوى",
+              "en": "File a complaint",
+              "fr": "Déposer une plainte"
+            },
+            "description": {
+              "ar": "تفاعل مباشر مع المصالح الفنية",
+              "en": "Direct technical service routing",
+              "fr": "Intervention rapide des services techniques"
+            }
+          }
+        ],
+        "mobileApp": {
+          "title": {
+            "ar": "البلدية في جيبك",
+            "en": "The municipality in your pocket",
+            "fr": "La commune dans votre poche"
+          },
+          "subtitle": {
+            "ar": "حمّل تطبيقة بلدية تطاوين الجنوبية للبقاء على اطلاع دائم",
+            "en": "Download the official app to stay updated",
+            "fr": "Téléchargez l'application officielle pour suivre vos démarches"
+          },
+          "badgeLabel": {
+            "ar": "متوفر على Google Play",
+            "en": "Available on Google Play",
+            "fr": "Disponible sur Google Play"
+          },
+          "downloadHref": "[À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "spacesTitle": {
+          "ar": "الفضاءات البلدية والتطبيقة الجوالة",
+          "en": "Municipal Spaces & Mobile App",
+          "fr": "Espaces Municipaux & Application Mobile"
+        }
+      }
+    },
+    {
+      "id": "cmxn3kojr004dvn28f83gpyt3",
+      "page": "municipality/presentation/history",
+      "pageTitle": {
+        "ar": "تاريخ المدينة",
+        "en": "History of the city",
+        "fr": "Histoire de la ville"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"تاريخ المدينة\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"History of the city\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Histoire de la ville » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "تاريخ المدينة",
+          "en": "History of the city",
+          "fr": "Histoire de la ville"
+        }
+      }
+    },
+    {
+      "id": "cmxn76r6n002dvn38qixiwto9",
+      "page": "municipality/presentation/visit",
+      "pageTitle": {
+        "ar": "زيارة المدينة",
+        "en": "Visiting the city",
+        "fr": "Visite de la ville"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "<span style=\"color: rgb(51, 51, 51); font-family: cairo; font-size: 14px; text-align: justify; white-space: normal;\">مدينة تطاوين في أقصى الجنوب الشرقي للجمهورية التونسية، وهي من ولايات تونس وأكبرها مساحة. يبلغ عدد سكانها أكثر من 142500 ساكن يقطنون أساسا شرق الجهة الذي يحده طبيعيا عن الجهة الغربية الصحراوية سلسلة جبال مطماطة. وتعتبر هذة السلسلة الجبلية هي وسلسلة جبال الضاهر هم من المشاهد الطبيعية في ولاية تطاوين. وليست الجهة الشرقية بأوفر حظا فأغلبها(40%) أراض قاحلة تعاني من نقص فادح في الموارد المائية السطحية ومراعي الأغنام.</span>",
+          "en": "Official CMS-managed content for \"Visiting the city\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Visite de la ville » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "زيارة المدينة",
+          "en": "Visiting the city",
+          "fr": "Visite de la ville"
+        }
+      }
+    },
+    {
+      "id": "cmxn3kokn004pvn28x3u0sju4",
+      "page": "municipality/presentation/buildings",
+      "pageTitle": {
+        "ar": "البناءات والمنشآت البلدية",
+        "en": "Municipal buildings",
+        "fr": "Établissements municipaux"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"البناءات والمنشآت البلدية\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Municipal buildings\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Établissements municipaux » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "البناءات والمنشآت البلدية",
+          "en": "Municipal buildings",
+          "fr": "Établissements municipaux"
+        }
+      }
+    },
+    {
+      "id": "cmxn75h6a0025vn38gr6o809l",
+      "page": "municipality/presentation/location",
+      "pageTitle": {
+        "ar": "الموقع الجغرافي",
+        "en": "Geographical location",
+        "fr": "Situation géographique"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "https://maps.app.goo.gl/BjdWjJRUsDW4ktjY9",
+          "en": "Official CMS-managed content for \"Geographical location\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Situation géographique » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "الموقع الجغرافي",
+          "en": "Geographical location",
+          "fr": "Situation géographique"
+        }
+      }
+    },
+    {
+      "id": "cmxn7vsez002jvn38mdu7n0ha",
+      "page": "municipality/services/civil-status",
+      "pageTitle": {
+        "ar": "خدمات الحالة المدنية",
+        "en": "Civil status services",
+        "fr": "État civil"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "شروط الانتفاع بالخدمة ا<div>لوثائق المطلوبة.</div><div>&nbsp;يقع الإعلام بالولادة خلال العشرة (10) أيام التي تلي الوضع. إذا لم يقع الإعلام بالولادة في الأجل القانوني فإنه لا يمكن لضابط الحالة المدنية تضمينها بدفاتره إلا بمقتضي إذن صادر عن رئيس المحكمة الابتدائية بالجهة التي ولد بها المولود.&nbsp;</div><div>يقع الإعلام بالولادة من طرف الأب أو الطبيب أو القابلة أو غيرهم من الأشخاص الذين شهدوا الوضع.&nbsp;</div><div>الإدلاء بالإرشادات المطلوبة الخاصة بالولادة (اسم المولود ، تاريخ الولادة ، مكانها و تقديم ملف يحتوي على الوثائق التي تثبت هوية أب وأم المولود و من بينها : فورا شهادة طبية. بطاقة التعريف الوطنية للمصرح أو الدفتر العائلي أو مضمون ولادة الأب أو مضمون زواج أو مضمون ولادة صادر عن ضابط الحالة المدنية الأجنبي (بالنسبة للمولودين خارج حدود الوطن أجل الحصول على الخدمة المراجع التشريعية و الترتيبية القانون عدد 3 لسنة 1957 المؤرخ في 1 أوت 1957 المتعلق بتنظيم الحالة المدنية. إجراءات إنجاز الخدمة منشور الوزير الأول عدد 15 المؤرخ في 14 فيفري 1989 المتعلق بتبسيط الإجراءات في خصوص وثائق الحالة المدنية. استقبال المواطن تسجيل المولود الجديد المصلحة المسداة للخدمة تسليم مضمون ولادة للمصرح مقابل استلام وصل خلاص المعاليم المستوجبة. مكان إيداع الملف قسم الحالة المدنية بالبلدية أو الدائرة البلدية مكان الحصول على الخدمة قسم الحالة المدنية بالبلدية أو الدائرة البلدية قسم الحالة المدنية بالبلدية أو الدائرة البلدية</div>",
+          "en": "Official CMS-managed content for \"Civil status services\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « État civil » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "خدمات الحالة المدنية",
+          "en": "Civil status services",
+          "fr": "État civil"
+        }
+      }
+    },
+    {
+      "id": "cmxn3kolt0059vn284nrw37zu",
+      "page": "municipality/services/urban-admin",
+      "pageTitle": {
+        "ar": "الخدمات الإدارية العمرانية",
+        "en": "Urban administration",
+        "fr": "Administration urbaine"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"الخدمات الإدارية العمرانية\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Urban administration\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Administration urbaine » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "الخدمات الإدارية العمرانية",
+          "en": "Urban administration",
+          "fr": "Administration urbaine"
+        }
+      }
+    },
+    {
+      "id": "cmxn3kom0005dvn28oym86v41",
+      "page": "municipality/services/taxes-payments",
+      "pageTitle": {
+        "ar": "خدمات الأداءات والرسوم",
+        "en": "Payment & taxes",
+        "fr": "Prestations & taxes"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"خدمات الأداءات والرسوم\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Payment & taxes\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Prestations & taxes » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "خدمات الأداءات والرسوم",
+          "en": "Payment & taxes",
+          "fr": "Prestations & taxes"
+        }
+      }
+    },
+    {
+      "id": "cmxn3kom6005hvn28gvk7e6ed",
+      "page": "municipality/services/commercial-activities",
+      "pageTitle": {
+        "ar": "الأنشطة التجارية والحرفية",
+        "en": "Commercial and artisanal activities",
+        "fr": "Activités commerciales et artisanales"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"الأنشطة التجارية والحرفية\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Commercial and artisanal activities\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Activités commerciales et artisanales » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "الأنشطة التجارية والحرفية",
+          "en": "Commercial and artisanal activities",
+          "fr": "Activités commerciales et artisanales"
+        }
+      }
+    },
+    {
+      "id": "cmxn3kome005lvn28fzihiryt",
+      "page": "municipality/services/economic-affairs",
+      "pageTitle": {
+        "ar": "خدمات الشؤون الاقتصادية",
+        "en": "Economic affairs",
+        "fr": "Affaires économiques"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"خدمات الشؤون الاقتصادية\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Economic affairs\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Affaires économiques » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "خدمات الشؤون الاقتصادية",
+          "en": "Economic affairs",
+          "fr": "Affaires économiques"
+        }
+      }
+    },
+    {
+      "id": "cmxn3koml005pvn28kxf1vvm4",
+      "page": "municipality/administration/guidelines",
+      "pageTitle": {
+        "ar": "إرشادات عن البلدية",
+        "en": "Guidelines",
+        "fr": "Directives sur la municipalité"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"إرشادات عن البلدية\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Guidelines\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Directives sur la municipalité » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "إرشادات عن البلدية",
+          "en": "Guidelines",
+          "fr": "Directives sur la municipalité"
+        }
+      }
+    },
+    {
+      "id": "cmxn3komv005tvn283a1akd4b",
+      "page": "municipality/administration/missions",
+      "pageTitle": {
+        "ar": "المهام الموكلة للبلدية",
+        "en": "Municipal missions",
+        "fr": "Missions confiées à la municipalité"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"المهام الموكلة للبلدية\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Municipal missions\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Missions confiées à la municipalité » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "المهام الموكلة للبلدية",
+          "en": "Municipal missions",
+          "fr": "Missions confiées à la municipalité"
+        }
+      }
+    },
+    {
+      "id": "cmxn3kon90061vn28mnuoqtxm",
+      "page": "municipality/administration/career-plans",
+      "pageTitle": {
+        "ar": "الخطط الوظيفية",
+        "en": "Career plans",
+        "fr": "Plans fonctionnels"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"الخطط الوظيفية\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Career plans\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Plans fonctionnels » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "الخطط الوظيفية",
+          "en": "Career plans",
+          "fr": "Plans fonctionnels"
+        }
+      }
+    },
+    {
+      "id": "cmxn3konh0065vn282vs1oh6l",
+      "page": "municipality/administration/hr-development",
+      "pageTitle": {
+        "ar": "تنمية الموارد البشرية",
+        "en": "HR development",
+        "fr": "Ressources humaines"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"تنمية الموارد البشرية\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"HR development\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Ressources humaines » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "تنمية الموارد البشرية",
+          "en": "HR development",
+          "fr": "Ressources humaines"
+        }
+      }
+    },
+    {
+      "id": "cmxn3konp0069vn28s9fyg5p2",
+      "page": "citizen-relations/access-to-information",
+      "pageTitle": {
+        "ar": "النفاذ إلى المعلومة",
+        "en": "Access to information",
+        "fr": "Accès à l'information"
+      },
+      "type": "RICH_TEXT",
+      "sectionKey": "main_content",
+      "contentJson": {
+        "body": {
+          "ar": "المحتوى الرسمي لصفحة \"النفاذ إلى المعلومة\" لبلدية تطاوين الجنوبية قابل للتحرير من لوحة التحكم CMS.\n\nالبيانات المرجعية الخاصة بالبلدية : [À_COMPLÉTER_TATAOUINE_SUD]",
+          "en": "Official CMS-managed content for \"Access to information\" of the Municipality of Tataouine South.\n\nMunicipality-specific data to be completed in CMS: [À_COMPLÉTER_TATAOUINE_SUD]",
+          "fr": "Contenu officiel administrable de la rubrique « Accès à l'information » pour la Commune de Tataouine Sud.\n\nInformations propres à compléter par l'administration municipale : [À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        "title": {
+          "ar": "النفاذ إلى المعلومة",
+          "en": "Access to information",
+          "fr": "Accès à l'information"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "cmxn3kons006bvn28o9upre39",
+      "slug": "tataouine-sud-developpement-local-2026",
+      "title": {
+        "ar": "بلدية تطاوين الجنوبية تواصل جهودها من أجل إقليم ديناميكي",
+        "en": "Municipality of Tataouine South continues its efforts for a dynamic territory",
+        "fr": "La Commune de Tataouine Sud poursuit ses efforts pour un territoire dynamique"
+      },
+      "excerpt": {
+        "ar": "في إطار برنامج التنمية المحلية، تعمل البلدية على تحسين الخدمات وتعزيز جودة حياة المواطنين.",
+        "en": "As part of its local development program, the municipality works to improve services and enhance citizen quality of life.",
+        "fr": "Dans le cadre de son programme de développement local, la commune œuvre pour améliorer les services et renforcer la qualité de vie des citoyens."
+      },
+      "body": {
+        "ar": "تعمل مصالح بلدية تطاوين الجنوبية على تطوير البنية التحتية والخدمات الرقمية.\n\nالتفاصيل الميدانية والاعتمادات: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Municipal services in Tataouine South continue local proximity and service modernization efforts.\n\nBudgetary figures: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Les services de la Commune de Tataouine Sud poursuivent les actions de proximité et de modernisation des démarches administratives.\n\nChiffres et détails budgétaires : [À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "cmxn3n9jd0008vnh4tij8qh3p",
+      "slug": "test-ai-draft-1797242273531",
+      "title": {
+        "ar": "بلاغ بلدي (مسودة): Campagne de propreté et plantation d’arbres à Tataouine Sud ",
+        "en": "Municipal notice (Draft): Campagne de propreté et plantation d’arbres à Tataouine Sud ",
+        "fr": "Communiqué municipal (Brouillon) : Campagne de propreté et plantation d’arbres à Tataouine Sud "
+      },
+      "excerpt": {
+        "ar": "ملخص أولي مولد آلياً للمراجعة البشرية — [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Preliminary draft generated for editorial review — [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Résumé préliminaire généré pour relecture éditoriale — [À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "body": {
+        "ar": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[مسودة للمراجعة والتحقق من المعطيات: [À_COMPLÉTER_TATAOUINE_SUD]]",
+        "en": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[MCP-generated draft pending human validation — [À_COMPLÉTER_TATAOUINE_SUD]]",
+        "fr": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[Brouillon généré via MCP à valider avant publication — [À_COMPLÉTER_TATAOUINE_SUD]]"
+      },
+      "status": "DRAFT"
+    },
+    {
+      "id": "cmxn4bib80008vnkgiaxslmox",
+      "slug": "test-ai-draft-1797243404645",
+      "title": {
+        "ar": "بلاغ بلدي (مسودة): Campagne de propreté et plantation d’arbres à Tataouine Sud ",
+        "en": "Municipal notice (Draft): Campagne de propreté et plantation d’arbres à Tataouine Sud ",
+        "fr": "Communiqué municipal (Brouillon) : Campagne de propreté et plantation d’arbres à Tataouine Sud "
+      },
+      "excerpt": {
+        "ar": "ملخص أولي مولد آلياً للمراجعة البشرية — [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Preliminary draft generated for editorial review — [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Résumé préliminaire généré pour relecture éditoriale — [À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "body": {
+        "ar": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[مسودة للمراجعة والتحقق من المعطيات: [À_COMPLÉTER_TATAOUINE_SUD]]",
+        "en": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[MCP-generated draft pending human validation — [À_COMPLÉTER_TATAOUINE_SUD]]",
+        "fr": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[Brouillon généré via MCP à valider avant publication — [À_COMPLÉTER_TATAOUINE_SUD]]"
+      },
+      "status": "DRAFT"
+    },
+    {
+      "id": "cmxno7p8s0008vn3styf64yej",
+      "slug": "test-ai-draft-1797276819331",
+      "title": {
+        "ar": "بلاغ بلدي (مسودة): Campagne de propreté et plantation d’arbres à Tataouine Sud ",
+        "en": "Municipal notice (Draft): Campagne de propreté et plantation d’arbres à Tataouine Sud ",
+        "fr": "Communiqué municipal (Brouillon) : Campagne de propreté et plantation d’arbres à Tataouine Sud "
+      },
+      "excerpt": {
+        "ar": "ملخص أولي مولد آلياً للمراجعة البشرية — [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Preliminary draft generated for editorial review — [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Résumé préliminaire généré pour relecture éditoriale — [À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "body": {
+        "ar": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[مسودة للمراجعة والتحقق من المعطيات: [À_COMPLÉTER_TATAOUINE_SUD]]",
+        "en": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[MCP-generated draft pending human validation — [À_COMPLÉTER_TATAOUINE_SUD]]",
+        "fr": "Campagne de propreté et plantation d’arbres à Tataouine Sud ce samedi.\n\n[Brouillon généré via MCP à valider avant publication — [À_COMPLÉTER_TATAOUINE_SUD]]"
+      },
+      "status": "DRAFT"
+    }
+  ],
+  "agenda": [
+    {
+      "id": "cmxn3kood006cvn284ccfy8kq",
+      "slug": "camp-hiver-foyer-taib-el-mahiri-2026",
+      "titleJson": {
+        "ar": "المخيم الشتوي بدار الشباب الطيب المهيري",
+        "en": "Winter Camp at Taib El-Mahiri Youth Center",
+        "fr": "Camp d’hiver du Foyer Taib El-Mahiri"
+      },
+      "descJson": {
+        "ar": "نشاط شبابي وثقافي ببلدية تطاوين الجنوبية ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "en": "Youth and cultural event hosted in Tataouine South ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "fr": "Activité culturelle et jeunesse organisée à Tataouine Sud ([À_COMPLÉTER_TATAOUINE_SUD])."
+      },
+      "locationJson": {
+        "ar": "تطاوين الجنوبية",
+        "en": "Tataouine South",
+        "fr": "Tataouine Sud"
+      },
+      "startDate": "2026-12-24T09:00:00.000Z",
+      "endDate": "2026-12-26T17:00:00.000Z",
+      "priceLabel": "45 DT",
+      "category": "JEUNESSE",
+      "coverMediaId": null,
+      "isActive": true,
+      "sortOrder": 0,
+      "status": "PUBLISHED",
+      "translationStatus": "OFFICIAL",
+      "source": null,
+      "createdAt": "2026-12-14T09:55:53.197Z",
+      "updatedAt": "2026-12-14T09:55:53.197Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "cmxn3koq5006ivn28tpyaxid5",
+      "title": {
+        "ar": "البرنامج الاستثماري التشاركي",
+        "en": "Participatory Investment Program",
+        "fr": "Programme d'Investissement Participatif"
+      },
+      "summary": {
+        "ar": "وثيقة نموذجية جاهزة للتحميل والتلخيص عبر الذكاء الاصطناعي ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "en": "Template official document ready for replacement and AI indexing ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "fr": "Document officiel modèle prêt pour remplacement et indexation IA ([À_COMPLÉTER_TATAOUINE_SUD])."
+      }
+    },
+    {
+      "id": "cmxn3koqm006lvn2815okxnnf",
+      "title": {
+        "ar": "البرنامج السنوي للاستثمار (PAI)",
+        "en": "Annual Investment Program (PAI)",
+        "fr": "Programme Annuel d'Investissement (PAI)"
+      },
+      "summary": {
+        "ar": "وثيقة نموذجية جاهزة للتحميل والتلخيص عبر الذكاء الاصطناعي ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "en": "Template official document ready for replacement and AI indexing ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "fr": "Document officiel modèle prêt pour remplacement et indexation IA ([À_COMPLÉTER_TATAOUINE_SUD])."
+      }
+    },
+    {
+      "id": "cmxn3kor0006ovn287y8vfvcx",
+      "title": {
+        "ar": "محضر جلسة المجلس البلدي",
+        "en": "Municipal Council Session Minutes",
+        "fr": "PV de séance du Conseil municipal"
+      },
+      "summary": {
+        "ar": "وثيقة نموذجية جاهزة للتحميل والتلخيص عبر الذكاء الاصطناعي ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "en": "Template official document ready for replacement and AI indexing ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "fr": "Document officiel modèle prêt pour remplacement et indexation IA ([À_COMPLÉTER_TATAOUINE_SUD])."
+      }
+    },
+    {
+      "id": "cmxn3korf006rvn2817klhq2q",
+      "title": {
+        "ar": "قرار بلدي نموذجي",
+        "en": "Municipal Decision (CMS Template)",
+        "fr": "Décision municipale (Modèle CMS)"
+      },
+      "summary": {
+        "ar": "وثيقة نموذجية جاهزة للتحميل والتلخيص عبر الذكاء الاصطناعي ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "en": "Template official document ready for replacement and AI indexing ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "fr": "Document officiel modèle prêt pour remplacement et indexation IA ([À_COMPLÉTER_TATAOUINE_SUD])."
+      }
+    },
+    {
+      "id": "cmxn3koru006uvn280ymj9jo5",
+      "title": {
+        "ar": "بلاغ بلدي للعموم",
+        "en": "Municipal Announcement (CMS Template)",
+        "fr": "Communiqué municipal (Modèle CMS)"
+      },
+      "summary": {
+        "ar": "وثيقة نموذجية جاهزة للتحميل والتلخيص عبر الذكاء الاصطناعي ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "en": "Template official document ready for replacement and AI indexing ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "fr": "Document officiel modèle prêt pour remplacement et indexation IA ([À_COMPLÉTER_TATAOUINE_SUD])."
+      }
+    }
+  ],
+  "gisLayers": [
+    {
+      "id": "cmxn3kosr006xvn28ies5ch1s",
+      "code": "MUNICIPAL_CENTROID",
+      "nameJson": {
+        "ar": "نقطة مرجعية - تطاوين الجنوبية",
+        "en": "Reference point — Tataouine South",
+        "fr": "Point de référence — Tataouine Sud"
+      },
+      "colorHex": "#02346D",
+      "geoJsonData": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                10.4518,
+                32.9297
+              ]
+            },
+            "properties": {
+              "name": "Commune de Tataouine Sud",
+              "note": "[À_COMPLÉTER_TATAOUINE_SUD]"
+            }
+          }
+        ]
+      },
+      "isVisibleByDefault": true,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-14T09:55:53.355Z"
+    }
+  ],
+  "gisPlaces": [
+    {
+      "id": "cmxn5yghz004lvn4cst7m4vzm",
+      "categoryId": "cmxn5ygge004fvn4ceajdwzj7",
+      "nameJson": {
+        "ar": "موقع مرجعي — بلدية تطاوين الجنوبية",
+        "en": "Reference point — Municipality of Tataouine South",
+        "fr": "Point de référence — Commune de Tataouine Sud"
+      },
+      "descriptionJson": {
+        "ar": "الموقع المرجعي الأولي على الخريطة ([À_COMPLÉTER_TATAOUINE_SUD]) — قابل للتعديل وإضافة مواقع جديدة من لوحة التحكم.",
+        "en": "Initial reference location on the map ([À_COMPLÉTER_TATAOUINE_SUD]) — editable from the GIS admin console.",
+        "fr": "Emplacement de référence initial sur la carte ([À_COMPLÉTER_TATAOUINE_SUD]) — administrable et modifiable depuis la console SIG."
+      },
+      "addressJson": {
+        "ar": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "latitude": 32.9297,
+      "longitude": 10.4518,
+      "googleMapsUrl": "https://www.google.com/maps?q=32.9297,10.4518",
+      "isVisible": true,
+      "translationStatus": "OFFICIAL",
+      "source": null,
+      "createdAt": "2026-12-14T11:02:35.016Z",
+      "updatedAt": "2026-12-14T11:02:35.016Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "cmxn3ko9y0003vn28hz6gsdmc",
+      "username": "citoyen_demo",
+      "email": "citoyen@example.tn",
+      "phone": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "role": "CITIZEN"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+npm.cmd --workspace=@tataouine/web run dev

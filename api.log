@@ -1,0 +1,62 @@
+
+> @tataouine/api@1.0.0 start
+> node dist/server.js
+
+{"level":30,"time":1797284714279,"pid":9516,"hostname":"DESKTOP-RG7EVGG","msg":"Server listening at http://127.0.0.1:4000"}
+[api] Serveur CMS Tataouine Sud prêt sur http://localhost:4000 (Swagger: /docs)
+{"level":30,"time":1797284714279,"pid":9516,"hostname":"DESKTOP-RG7EVGG","msg":"Server listening at http://10.229.245.107:4000"}
+{"level":30,"time":1797284716791,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-1","req":{"method":"GET","url":"/api/v1/settings","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63917},"msg":"incoming request"}
+{"level":30,"time":1797284716817,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-1","res":{"statusCode":200},"responseTime":25.72588799999994,"msg":"request completed"}
+{"level":30,"time":1797284721066,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-2","req":{"method":"GET","url":"/api/v1/news?all=true","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63937},"msg":"incoming request"}
+{"level":30,"time":1797284721090,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-2","res":{"statusCode":200},"responseTime":23.77860800000053,"msg":"request completed"}
+{"level":30,"time":1797284723484,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-3","req":{"method":"GET","url":"/api/v1/pages/home","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63952},"msg":"incoming request"}
+{"level":30,"time":1797284723486,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-4","req":{"method":"GET","url":"/api/v1/news?limit=6","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63953},"msg":"incoming request"}
+{"level":30,"time":1797284723487,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-5","req":{"method":"GET","url":"/api/v1/agenda","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63954},"msg":"incoming request"}
+{"level":30,"time":1797284723488,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-6","req":{"method":"GET","url":"/api/v1/documents?limit=20","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63955},"msg":"incoming request"}
+{"level":30,"time":1797284723504,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-3","res":{"statusCode":200},"responseTime":20.31299200000103,"msg":"request completed"}
+{"level":30,"time":1797284723529,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-4","res":{"statusCode":200},"responseTime":42.64499199999955,"msg":"request completed"}
+{"level":30,"time":1797284723540,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-5","res":{"statusCode":200},"responseTime":52.96819200000027,"msg":"request completed"}
+{"level":30,"time":1797284723575,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-6","res":{"statusCode":200},"responseTime":86.97108799999842,"msg":"request completed"}
+{"level":30,"time":1797284726824,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-7","req":{"method":"GET","url":"/api/v1/settings","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63952},"msg":"incoming request"}
+{"level":30,"time":1797284726824,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-8","req":{"method":"GET","url":"/api/v1/menus","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63953},"msg":"incoming request"}
+{"level":30,"time":1797284726825,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-9","req":{"method":"GET","url":"/api/v1/translations","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":63954},"msg":"incoming request"}
+{"level":30,"time":1797284726834,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-7","res":{"statusCode":200},"responseTime":10.618000000000393,"msg":"request completed"}
+{"level":30,"time":1797284726845,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-8","res":{"statusCode":200},"responseTime":20.889600000000428,"msg":"request completed"}
+{"level":30,"time":1797284726854,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-9","res":{"statusCode":200},"responseTime":28.885503999999855,"msg":"request completed"}
+{"level":30,"time":1797284732870,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-a","req":{"method":"GET","url":"/api/v1/documents?categoryCode=DECISIONS","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":64018},"msg":"incoming request"}
+{"level":30,"time":1797284732873,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-b","req":{"method":"GET","url":"/api/v1/documents?categoryCode=DECISIONS","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":64019},"msg":"incoming request"}
+{"level":30,"time":1797284732905,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-a","res":{"statusCode":200},"responseTime":34.999791999998706,"msg":"request completed"}
+{"level":30,"time":1797284732934,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-b","res":{"statusCode":200},"responseTime":60.9402880000016,"msg":"request completed"}
+{"level":30,"time":1797284748037,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-c","req":{"method":"GET","url":"/api/v1/documents?categoryCode=DECISIONS&fiscalYear=2026","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":64097},"msg":"incoming request"}
+{"level":30,"time":1797284748064,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-c","res":{"statusCode":200},"responseTime":27.128687999997055,"msg":"request completed"}
+{"level":30,"time":1797284971345,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-d","req":{"method":"GET","url":"/api/v1/pages/home","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":65356},"msg":"incoming request"}
+{"level":30,"time":1797284971347,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-e","req":{"method":"GET","url":"/api/v1/news?limit=6","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":65357},"msg":"incoming request"}
+{"level":30,"time":1797284971348,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-f","req":{"method":"GET","url":"/api/v1/agenda","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":65358},"msg":"incoming request"}
+{"level":30,"time":1797284971348,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-g","req":{"method":"GET","url":"/api/v1/documents?limit=20","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":65359},"msg":"incoming request"}
+{"level":30,"time":1797284971370,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-d","res":{"statusCode":200},"responseTime":24.40769600000931,"msg":"request completed"}
+{"level":30,"time":1797284971408,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-e","res":{"statusCode":200},"responseTime":61.169104000000516,"msg":"request completed"}
+{"level":30,"time":1797284971422,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-f","res":{"statusCode":200},"responseTime":74.4337119999982,"msg":"request completed"}
+{"level":30,"time":1797284971479,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-g","res":{"statusCode":200},"responseTime":130.93640000000596,"msg":"request completed"}
+{"level":30,"time":1797285028671,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-h","req":{"method":"GET","url":"/api/v1/settings","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":65356},"msg":"incoming request"}
+{"level":30,"time":1797285028672,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-i","req":{"method":"GET","url":"/api/v1/menus","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":65357},"msg":"incoming request"}
+{"level":30,"time":1797285028672,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-j","req":{"method":"GET","url":"/api/v1/translations","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":65358},"msg":"incoming request"}
+{"level":30,"time":1797285028691,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-k","req":{"method":"GET","url":"/api/v1/news?limit=6","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":49312},"msg":"incoming request"}
+{"level":30,"time":1797285028692,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-l","req":{"method":"GET","url":"/api/v1/agenda","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":49313},"msg":"incoming request"}
+{"level":30,"time":1797285028692,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-m","req":{"method":"GET","url":"/api/v1/documents?limit=20","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":49314},"msg":"incoming request"}
+{"level":30,"time":1797285028693,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-h","res":{"statusCode":200},"responseTime":22.36150399997132,"msg":"request completed"}
+{"level":30,"time":1797285028694,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-n","req":{"method":"GET","url":"/api/v1/pages/home","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":65359},"msg":"incoming request"}
+{"level":30,"time":1797285028705,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-i","res":{"statusCode":200},"responseTime":33.14670399995521,"msg":"request completed"}
+{"level":30,"time":1797285028713,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-j","res":{"statusCode":200},"responseTime":40.34548800002085,"msg":"request completed"}
+{"level":30,"time":1797285028744,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-k","res":{"statusCode":200},"responseTime":53.505504000000656,"msg":"request completed"}
+{"level":30,"time":1797285028757,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-l","res":{"statusCode":200},"responseTime":65.28380799997831,"msg":"request completed"}
+{"level":30,"time":1797285028804,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-m","res":{"statusCode":200},"responseTime":111.43379199999617,"msg":"request completed"}
+{"level":30,"time":1797285028828,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-n","res":{"statusCode":200},"responseTime":134.5930079999962,"msg":"request completed"}
+{"level":30,"time":1797285069022,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-o","req":{"method":"GET","url":"/api/v1/documents?categoryCode=DECISIONS","host":"127.0.0.1:4000","remoteAddress":"127.0.0.1","remotePort":49861},"msg":"incoming request"}
+{"level":30,"time":1797285069060,"pid":9516,"hostname":"DESKTOP-RG7EVGG","reqId":"req-o","res":{"statusCode":200},"responseTime":37.87300800002413,"msg":"request completed"}
+npm error Lifecycle script `start` failed with error:
+npm error code 4294967295
+npm error path C:\Users\User1\Desktop\tataouine\apps\api
+npm error workspace @tataouine/api@1.0.0
+npm error location C:\Users\User1\Desktop\tataouine\apps\api
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c node dist/server.js

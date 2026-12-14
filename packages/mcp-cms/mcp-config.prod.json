@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "tataouine-cms-prod": {
+      "transport": "streamable-http",
+      "url": "http://mcp-cms:4100/mcp",
+      "headers": {
+        "X-MCP-Token": "${MCP_SERVICE_TOKEN}"
+      },
+      "security": {
+        "allowPublish": false,
+        "allowDelete": false,
+        "redactPii": true,
+        "auditSource": "AI_MCP"
+      }
+    }
+  }
+}

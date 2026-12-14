@@ -1,0 +1,19 @@
+{
+  "name": "@tataouine/mcp-cms",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node ./dist/server.js --transport=stdio",
+    "start:http": "node ./dist/server.js --transport=http"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "@tataouine/db": "*",
+    "@tataouine/shared": "*",
+    "pdf-parse": "^1.1.1",
+    "zod": "^3.24.1"
+  }
+}

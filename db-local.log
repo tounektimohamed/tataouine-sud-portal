@@ -1,0 +1,5 @@
+
+> tataouine-sud-portal@1.0.0 db:local
+> node packages/db/dist/local-pg.js
+
+[local-pg] PostgreSQL local (PGlite) démarré sur 127.0.0.1:5432 (data: C:\Users\User1\Desktop\tataouine\data\pgdata)

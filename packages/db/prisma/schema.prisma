@@ -1,0 +1,929 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  MUNICIPAL_EDITOR
+  TECHNICAL_AGENT
+  PORTFOLIO_OWNER
+  CITIZEN
+}
+
+enum Locale {
+  ar
+  fr
+  en
+}
+
+enum PublishStatus {
+  DRAFT
+  IN_REVIEW
+  PUBLISHED
+  ARCHIVED
+}
+
+enum MenuLocation {
+  TOP_BAR
+  HEADER_MAIN
+  HEADER_RUBRIQUES
+  FOOTER_COL_1
+  FOOTER_COL_2
+  FOOTER_COL_3
+  FOOTER_COL_4
+}
+
+enum BlockType {
+  HERO_BANNER
+  QUICK_ACCESS_GRID
+  NEWS_AGENDA_SPLIT
+  KPI_PRESENTATION
+  DOCS_SHOWCASE
+  ONLINE_SERVICES
+  SPACES_MOBILE_BANNER
+  RICH_TEXT
+  DATA_TABLE
+  ORG_CHART
+  COUNCIL_DIRECTORY
+  PHOTO_ALBUM
+  GIS_VIEWER
+  COMPETITIONS_LIST
+  CONTACT_SECTION
+}
+
+enum RequestType {
+  BUILDING_PERMIT
+  ELECTRICITY_PERMIT
+  WATER_PERMIT
+  COMPLAINT
+  INFO_ACCESS
+  CONTACT_INQUIRY
+}
+
+enum RequestStatus {
+  SUBMITTED
+  UNDER_REVIEW
+  ADDITIONAL_INFO_REQUIRED
+  IN_PROGRESS
+  RESOLVED
+  APPROVED
+  REJECTED
+}
+
+enum PriorityLevel {
+  LOW
+  MEDIUM
+  HIGH
+  URGENT
+}
+
+enum ActorSource {
+  WEB_UI
+  API_CLIENT
+  AI_MCP
+  SYSTEM
+}
+
+enum TranslationStatus {
+  OFFICIAL
+  TO_VALIDATE
+  PLACEHOLDER
+}
+
+enum PortfolioStatus {
+  DRAFT
+  PENDING_REVIEW
+  PUBLISHED
+  SUSPENDED
+}
+
+enum WasteType {
+  MENAGER
+  RECYCLABLE
+  ENCOMBRANTS
+  VERTS
+  AUTRE
+  NON_RENSEIGNE
+}
+
+enum AlertLevel {
+  INFO
+  WARNING
+  URGENT
+}
+
+enum FaqValidationStatus {
+  VALIDATED
+  TO_VALIDATE
+}
+
+model User {
+  id              String    @id @default(cuid())
+  username        String    @unique
+  email           String    @unique
+  passwordHash    String
+  fullName        String
+  phone           String?
+  cinEncrypted    String?
+  cinHash         String?   @unique
+  role            Role      @default(CITIZEN)
+  preferredLocale Locale    @default(fr)
+  isActive        Boolean   @default(true)
+  emailVerifiedAt DateTime?
+  lastLoginAt     DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  passwordResets   PasswordResetToken[]
+  authoredPages    Page[]            @relation("PageAuthor")
+  pageRevisions    PageRevision[]    @relation("RevisionAuthor")
+  authoredArticles NewsArticle[]     @relation("ArticleAuthor")
+  uploadedDocs     Document[]        @relation("DocUploader")
+  citizenRequests  CitizenRequest[]  @relation("RequestOwner")
+  assignedRequests CitizenRequest[]  @relation("RequestAssignee")
+  requestSteps     RequestStepLog[]  @relation("StepActor")
+  auditLogs        AuditLog[]
+  artisanPortfolios ArtisanPortfolio[] @relation("UserArtisanPortfolios")
+  femmePortfolios  PortfolioFemme[]       @relation("UserFemmePortfolios")
+  femmeConsents    ConsentementPortfolio[] @relation("UserFemmeConsents")
+  femmeReviews     PortfolioFemme[]       @relation("FemmePortfolioReviewer")
+  femmeSignalementsHandled SignalementPortfolio[] @relation("FemmeSignalementHandler")
+}
+
+model PasswordResetToken {
+  id        String    @id @default(cuid())
+  userId    String
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model SiteSetting {
+  id          String   @id @default(cuid())
+  key         String   @unique
+  valueJson   Json
+  description String?
+  source      String?
+  updatedAt   DateTime @updatedAt
+}
+
+model UiTranslation {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  group     String   @default("common")
+  valueJson Json
+  source    String?
+  updatedAt DateTime @updatedAt
+
+  @@index([group])
+}
+
+model MenuItem {
+  id           String       @id @default(cuid())
+  location     MenuLocation
+  parentId     String?
+  labelJson    Json
+  href         String
+  icon         String?
+  badgeJson    Json?
+  isExternal   Boolean      @default(false)
+  sortOrder    Int          @default(0)
+  isVisible    Boolean      @default(true)
+  requiredRole Role?
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+
+  parent   MenuItem?  @relation("MenuHierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children MenuItem[] @relation("MenuHierarchy")
+
+  @@index([location, sortOrder])
+}
+
+model Page {
+  id                String            @id @default(cuid())
+  slug              String            @unique
+  templateKey       String
+  titleJson         Json
+  seoDescJson       Json?
+  breadcrumbParent  String?
+  status            PublishStatus     @default(DRAFT)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  previewToken      String?
+  publishedAt       DateTime?
+  authorId          String
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  author    User           @relation("PageAuthor", fields: [authorId], references: [id])
+  blocks    PageBlock[]
+  revisions PageRevision[]
+
+  @@index([status, slug])
+}
+
+model PageRevision {
+  id         String   @id @default(cuid())
+  pageId     String
+  version    Int
+  titleJson  Json
+  blocksJson Json
+  note       String?
+  authorId   String?
+  createdAt  DateTime @default(now())
+
+  page   Page  @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  author User? @relation("RevisionAuthor", fields: [authorId], references: [id])
+
+  @@index([pageId, version])
+}
+
+model PageBlock {
+  id           String    @id @default(cuid())
+  pageId       String
+  type         BlockType
+  sectionKey   String
+  contentJson  Json
+  settingsJson Json?
+  sortOrder    Int       @default(0)
+  isVisible    Boolean   @default(true)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  page Page @relation(fields: [pageId], references: [id], onDelete: Cascade)
+
+  @@index([pageId, sortOrder])
+}
+
+model NewsArticle {
+  id                String            @id @default(cuid())
+  slug              String            @unique
+  category          String
+  titleJson         Json
+  excerptJson       Json
+  bodyJson          Json
+  coverMediaId      String?
+  isFeatured        Boolean           @default(false)
+  isActive          Boolean           @default(true)
+  sortOrder         Int               @default(0)
+  status            PublishStatus     @default(DRAFT)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  publishedAt       DateTime?
+  authorId          String
+  aiGenerated       Boolean           @default(false)
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  author     User        @relation("ArticleAuthor", fields: [authorId], references: [id])
+  coverMedia MediaAsset? @relation(fields: [coverMediaId], references: [id])
+
+  @@index([status, isActive, publishedAt])
+  @@index([category])
+}
+
+model AgendaEvent {
+  id                String            @id @default(cuid())
+  slug              String            @unique
+  titleJson         Json
+  descJson          Json
+  locationJson      Json
+  startDate         DateTime
+  endDate           DateTime?
+  priceLabel        String?
+  category          String
+  coverMediaId      String?
+  isActive          Boolean           @default(true)
+  sortOrder         Int               @default(0)
+  status            PublishStatus     @default(DRAFT)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  coverMedia MediaAsset? @relation(fields: [coverMediaId], references: [id])
+
+  @@index([status, isActive, startDate])
+}
+
+model MediaAsset {
+  id           String   @id @default(cuid())
+  fileName     String
+  originalName String
+  mimeType     String
+  sizeBytes    Int
+  sha256       String   @unique
+  storagePath  String
+  source       String?
+  altTextJson  Json?
+  createdAt    DateTime @default(now())
+
+  articles      NewsArticle[]
+  events        AgendaEvent[]
+  documents     Document[]
+  councilPhotos CouncilMember[]
+  albumPhotos   SessionPhoto[]
+}
+
+model DocumentCategory {
+  id          String   @id @default(cuid())
+  code        String   @unique
+  legacyIdm   Int?
+  nameJson    Json
+  parentGroup String
+  sortOrder   Int      @default(0)
+
+  documents Document[]
+}
+
+model Document {
+  id                String            @id @default(cuid())
+  categoryId        String
+  mediaId           String
+  referenceCode     String?
+  titleJson         Json
+  summaryJson       Json?
+  keywordsJson      Json?
+  fiscalYear        Int
+  localityTag       String?
+  publishedDate     DateTime
+  downloadCount     Int               @default(0)
+  isActive          Boolean           @default(true)
+  sortOrder         Int               @default(0)
+  status            PublishStatus     @default(DRAFT)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  uploaderId        String
+  aiExtracted       Boolean           @default(false)
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  category DocumentCategory @relation(fields: [categoryId], references: [id])
+  media    MediaAsset       @relation(fields: [mediaId], references: [id])
+  uploader User             @relation("DocUploader", fields: [uploaderId], references: [id])
+
+  @@index([categoryId, fiscalYear, status, isActive])
+}
+
+model CouncilMember {
+  id                String            @id @default(cuid())
+  fullNameJson      Json
+  roleJson          Json
+  commissionJson    Json?
+  mandatePeriod     String
+  photoMediaId      String?
+  sortOrder         Int               @default(0)
+  isActive          Boolean           @default(true)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+
+  photo MediaAsset? @relation(fields: [photoMediaId], references: [id])
+}
+
+model SessionPhoto {
+  id               String   @id @default(cuid())
+  sessionTitleJson Json
+  sessionDate      DateTime
+  mediaId          String
+  sortOrder        Int      @default(0)
+  source           String?
+
+  media MediaAsset @relation(fields: [mediaId], references: [id])
+}
+
+model ExternalCompetition {
+  id                String            @id @default(cuid())
+  refCode           String            @unique
+  titleJson         Json
+  descJson          Json
+  openDate          DateTime
+  closeDate         DateTime
+  attachmentUrl     String?
+  isActive          Boolean           @default(true)
+  status            PublishStatus     @default(DRAFT)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+}
+
+model GisLayer {
+  id                 String   @id @default(cuid())
+  code               String   @unique
+  nameJson           Json
+  colorHex           String
+  geoJsonData        Json
+  isVisibleByDefault Boolean  @default(true)
+  sortOrder          Int      @default(0)
+  updatedAt          DateTime @updatedAt
+}
+
+model GisCategory {
+  id                String            @id @default(cuid())
+  code              String            @unique
+  nameJson          Json
+  colorHex          String
+  badgeLabel        String
+  isVisible         Boolean           @default(true)
+  sortOrder         Int               @default(0)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  places GisPlace[]
+}
+
+model GisPlace {
+  id                String            @id @default(cuid())
+  categoryId        String
+  nameJson          Json
+  descriptionJson   Json
+  addressJson       Json?
+  latitude          Float
+  longitude         Float
+  googleMapsUrl     String?
+  isVisible         Boolean           @default(true)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  category GisCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@index([categoryId, isVisible])
+}
+
+model CitizenRequest {
+  id              String        @id @default(cuid())
+  trackingNumber  String        @unique
+  type            RequestType
+  status          RequestStatus @default(SUBMITTED)
+  priority        PriorityLevel @default(MEDIUM)
+
+  ownerUserId    String?
+  applicantName  String
+  applicantPhone String?
+  applicantEmail String?
+  cinHash        String?
+  cinMasked      String?
+
+  subject         String
+  description     String
+  address         String?
+  latitude        Float?
+  longitude       Float?
+  attachmentPaths Json?
+
+  aiCategory       String?
+  aiPriority       PriorityLevel?
+  aiSummary        String?
+  aiDraftReplyJson Json?
+
+  assignedAgentId String?
+  resolvedAt      DateTime?
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  owner         User?            @relation("RequestOwner", fields: [ownerUserId], references: [id])
+  assignedAgent User?            @relation("RequestAssignee", fields: [assignedAgentId], references: [id])
+  steps         RequestStepLog[]
+
+  @@index([trackingNumber, cinHash])
+  @@index([type, status])
+  @@index([assignedAgentId])
+}
+
+model RequestStepLog {
+  id             String         @id @default(cuid())
+  requestId      String
+  fromStatus     RequestStatus?
+  toStatus       RequestStatus
+  publicNoteJson Json?
+  internalNote   String?
+  actorId        String?
+  createdAt      DateTime       @default(now())
+
+  request CitizenRequest @relation(fields: [requestId], references: [id], onDelete: Cascade)
+  actor   User?          @relation("StepActor", fields: [actorId], references: [id])
+}
+
+model AuditLog {
+  id         String      @id @default(cuid())
+  actorId    String?
+  actorRole  Role?
+  source     ActorSource @default(WEB_UI)
+  action     String
+  entityType String
+  entityId   String
+  beforeJson Json?
+  afterJson  Json?
+  ipAddress  String?
+  createdAt  DateTime    @default(now())
+
+  actor User? @relation(fields: [actorId], references: [id])
+
+  @@index([entityType, entityId])
+  @@index([createdAt])
+}
+
+model ArtisanPortfolio {
+  id                       String          @id @default(cuid())
+  slug                     String          @unique
+  ownerUserId              String
+  brandNameJson            Json
+  ownerName                String
+  craftCategory            String
+  bioJson                  Json
+  locality                 String?
+  phone                    String?
+  whatsapp                 String?
+  email                    String?
+  websiteOrSocial          String?
+  coverImageUrl            String?
+  seekingInvestment        Boolean         @default(false)
+  investmentGoalTnd        Int?
+  investmentPitchJson      Json?
+  yearsExperience          Int?
+  isVerifiedByMunicipality Boolean         @default(false)
+  isFeatured               Boolean         @default(false)
+  status                   PortfolioStatus @default(PUBLISHED)
+  viewsCount               Int             @default(0)
+  createdAt                DateTime        @default(now())
+  updatedAt                DateTime        @updatedAt
+
+  owner     User                         @relation("UserArtisanPortfolios", fields: [ownerUserId], references: [id], onDelete: Cascade)
+  products  ArtisanProduct[]
+  inquiries PortfolioInvestmentInquiry[]
+
+  @@index([ownerUserId])
+  @@index([craftCategory, status])
+  @@index([seekingInvestment, status])
+}
+
+model ArtisanProduct {
+  id              String   @id @default(cuid())
+  portfolioId     String
+  titleJson       Json
+  descriptionJson Json
+  category        String
+  priceTnd        Float?
+  minOrderQty     Int?
+  unitLabel       String?
+  imageUrl        String?
+  galleryJson     Json?
+  materialsJson   Json?
+  isAvailable     Boolean  @default(true)
+  isFeatured      Boolean  @default(false)
+  sortOrder       Int      @default(0)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  portfolio ArtisanPortfolio @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+
+  @@index([portfolioId, sortOrder])
+}
+
+model PortfolioInvestmentInquiry {
+  id                String   @id @default(cuid())
+  portfolioId       String
+  senderName        String
+  senderEmail       String?
+  senderPhone       String?
+  organization      String?
+  inquiryType       String   @default("INVESTMENT")
+  proposedAmountTnd Int?
+  message           String
+  status            String   @default("NEW")
+  createdAt         DateTime @default(now())
+
+  portfolio ArtisanPortfolio @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+
+  @@index([portfolioId, createdAt])
+}
+
+// ============================================================
+// PHASE 3 TER — Calendrier de collecte, Numéros d'urgence, FAQ
+// ============================================================
+
+model Quartier {
+  id                String            @id @default(cuid())
+  code              String            @unique
+  nameJson          Json
+  descriptionJson   Json?
+  isActive          Boolean           @default(true)
+  sortOrder         Int               @default(0)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  creneaux CreneauCollecte[]
+  femmePortfolios PortfolioFemme[]
+
+  @@index([isActive, sortOrder])
+}
+
+model CreneauCollecte {
+  id                String            @id @default(cuid())
+  quartierId        String
+  dayOfWeek         Int? // 1 = lundi ... 7 = dimanche ; null = jour à compléter
+  timeLabel         String            @default("[À_COMPLÉTER_TATAOUINE_SUD]")
+  wasteType         WasteType         @default(NON_RENSEIGNE)
+  remarkJson        Json?
+  isActive          Boolean           @default(true)
+  sortOrder         Int               @default(0)
+  translationStatus TranslationStatus @default(TO_VALIDATE)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  quartier Quartier @relation(fields: [quartierId], references: [id], onDelete: Cascade)
+
+  @@index([quartierId, dayOfWeek, isActive])
+}
+
+model CollecteAlerte {
+  id                String            @id @default(cuid())
+  titleJson         Json
+  messageJson       Json
+  level             AlertLevel        @default(WARNING)
+  startsAt          DateTime?
+  endsAt            DateTime?
+  isActive          Boolean           @default(true)
+  status            PublishStatus     @default(DRAFT)
+  translationStatus TranslationStatus @default(TO_VALIDATE)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  @@index([isActive, status, startsAt, endsAt])
+}
+
+model NumeroUrgence {
+  id                String            @id @default(cuid())
+  code              String            @unique
+  nameJson          Json
+  phone             String
+  secondaryPhone    String?
+  hoursJson         Json
+  whenToCallJson    Json
+  notesJson         Json?
+  icon              String?
+  colorHex          String?
+  sortOrder         Int               @default(0)
+  isActive          Boolean           @default(true)
+  status            PublishStatus     @default(DRAFT)
+  translationStatus TranslationStatus @default(TO_VALIDATE)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  @@index([isActive, status, sortOrder])
+}
+
+model FaqCategorie {
+  id                String            @id @default(cuid())
+  code              String            @unique
+  nameJson          Json
+  descriptionJson   Json?
+  icon              String?
+  sortOrder         Int               @default(0)
+  isActive          Boolean           @default(true)
+  translationStatus TranslationStatus @default(OFFICIAL)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  items FaqItem[]
+
+  @@index([isActive, sortOrder])
+}
+
+model FaqItem {
+  id                String              @id @default(cuid())
+  slug              String              @unique
+  categoryId        String
+  questionJson      Json
+  answerJson        Json
+  keywordsJson      Json?
+  validationStatus  FaqValidationStatus @default(TO_VALIDATE)
+  isFeatured        Boolean             @default(false)
+  isActive          Boolean             @default(true)
+  sortOrder         Int                 @default(0)
+  status            PublishStatus       @default(DRAFT)
+  translationStatus TranslationStatus   @default(TO_VALIDATE)
+  source            String?
+  createdAt         DateTime            @default(now())
+  updatedAt         DateTime            @updatedAt
+
+  category FaqCategorie @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@index([categoryId, status, isActive, sortOrder])
+}
+
+// ============================================================
+// PHASE 3 QUATER — Espace Femmes Entrepreneures
+// ============================================================
+
+enum FemmePortfolioStatus {
+  DRAFT
+  SUBMITTED
+  VALIDATED
+  PUBLISHED
+  REJECTED
+  SUSPENDED
+}
+
+enum FemmeMediaKind {
+  LOGO
+  COVER
+  GALLERY
+  PRODUCT
+}
+
+enum FemmeBlockType {
+  TEXT
+  IMAGE
+  GALLERY
+  CONTACT
+}
+
+enum SignalementStatus {
+  NEW
+  REVIEWED
+  DISMISSED
+}
+
+enum ConsentementScope {
+  PUBLICATION
+  CONTACTS
+  IMAGE_RIGHTS
+}
+
+model CategorieActivite {
+  id                String            @id @default(cuid())
+  code              String            @unique
+  nameJson          Json
+  descriptionJson   Json?
+  icon              String?
+  isActive          Boolean           @default(true)
+  sortOrder         Int               @default(0)
+  translationStatus TranslationStatus @default(TO_VALIDATE)
+  source            String?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  portfolios PortfolioFemme[]
+
+  @@index([isActive, sortOrder])
+}
+
+model PortfolioFemme {
+  id                String               @id @default(cuid())
+  slug              String               @unique
+  ownerUserId       String
+  publicName        String
+  activityNameJson  Json
+  bioJson           Json
+  savoirFaireJson   Json?
+  categoryId        String
+  quartierId        String?
+  zoneLabel         String?
+  status            FemmePortfolioStatus @default(DRAFT)
+  isFeatured        Boolean              @default(false)
+  isDemo            Boolean              @default(false)
+  moderationNote    String?
+  source            String?
+  submittedAt       DateTime?
+  reviewedAt        DateTime?
+  reviewedById      String?
+  publishedAt       DateTime?
+  viewsCount        Int                  @default(0)
+
+  // Contacts choisis par la porteuse — publiés uniquement si le drapeau show* est actif.
+  contactPhone      String?
+  contactWhatsapp   String?
+  contactEmail      String?
+  contactFacebook   String?
+  contactInstagram  String?
+  contactWebsite    String?
+  showPhone         Boolean              @default(false)
+  showWhatsapp      Boolean              @default(false)
+  showEmail         Boolean              @default(false)
+  showSocial        Boolean              @default(false)
+
+  createdAt         DateTime             @default(now())
+  updatedAt         DateTime             @updatedAt
+
+  owner         User                    @relation("UserFemmePortfolios", fields: [ownerUserId], references: [id], onDelete: Cascade)
+  reviewedBy    User?                   @relation("FemmePortfolioReviewer", fields: [reviewedById], references: [id])
+  category      CategorieActivite       @relation(fields: [categoryId], references: [id])
+  quartier      Quartier?               @relation(fields: [quartierId], references: [id])
+  produits      ProduitPortfolio[]
+  medias        MediaPortfolio[]
+  blocs         PortfolioFemmeBloc[]
+  consentements ConsentementPortfolio[]
+  signalements  SignalementPortfolio[]
+
+  @@index([ownerUserId])
+  @@index([status, isFeatured, publishedAt])
+  @@index([categoryId, status])
+  @@index([quartierId, status])
+}
+
+model ProduitPortfolio {
+  id              String   @id @default(cuid())
+  portfolioId     String
+  nameJson        Json
+  descriptionJson Json?
+  priceLabel      String?
+  imageUrl        String?
+  sortOrder       Int      @default(0)
+  isActive        Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  portfolio PortfolioFemme @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+
+  @@index([portfolioId, sortOrder])
+}
+
+model MediaPortfolio {
+  id          String         @id @default(cuid())
+  portfolioId String
+  kind        FemmeMediaKind @default(GALLERY)
+  url         String
+  altJson     Json?
+  mimeType    String
+  sizeBytes   Int
+  sortOrder   Int            @default(0)
+  createdAt   DateTime       @default(now())
+
+  portfolio PortfolioFemme @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+
+  @@index([portfolioId, kind, sortOrder])
+}
+
+model PortfolioFemmeBloc {
+  id          String         @id @default(cuid())
+  portfolioId String
+  type        FemmeBlockType
+  contentJson Json
+  sortOrder   Int            @default(0)
+  isVisible   Boolean        @default(true)
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+
+  portfolio PortfolioFemme @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+
+  @@index([portfolioId, sortOrder])
+}
+
+model ConsentementPortfolio {
+  id               String            @id @default(cuid())
+  portfolioId      String
+  userId           String
+  scope            ConsentementScope @default(PUBLICATION)
+  textVersion      String            @default("v1")
+  textSnapshotJson Json?
+  granted          Boolean           @default(true)
+  acceptedAt       DateTime          @default(now())
+  revokedAt        DateTime?
+  ipAddress        String?
+  userAgent        String?
+
+  portfolio PortfolioFemme @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+  user      User           @relation("UserFemmeConsents", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([portfolioId, scope, granted])
+  @@index([userId])
+}
+
+model SignalementPortfolio {
+  id              String            @id @default(cuid())
+  portfolioId     String
+  reason          String
+  details         String?
+  reporterName    String?
+  reporterEmail   String?
+  status          SignalementStatus @default(NEW)
+  handledById     String?
+  handledAt       DateTime?
+  resolutionNote  String?
+  createdAt       DateTime          @default(now())
+
+  portfolio PortfolioFemme @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+  handledBy User?          @relation("FemmeSignalementHandler", fields: [handledById], references: [id])
+
+  @@index([portfolioId, status])
+  @@index([status, createdAt])
+}

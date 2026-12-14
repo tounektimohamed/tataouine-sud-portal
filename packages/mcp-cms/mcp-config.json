@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "tataouine-cms": {
+      "command": "node",
+      "args": ["packages/mcp-cms/dist/server.js", "--transport=stdio"],
+      "env": {
+        "DATABASE_URL": "postgresql://postgres:postgres@localhost:5432/tataouine_cms?schema=public",
+        "STORAGE_LOCAL_DIR": "./storage",
+        "MCP_ALLOW_PUBLISH": "false",
+        "MCP_ALLOW_DELETE": "false",
+        "MCP_REDACT_PII": "true"
+      }
+    }
+  }
+}

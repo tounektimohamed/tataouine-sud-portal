@@ -1,0 +1,25 @@
+{
+  "name": "@tataouine/db",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "generate": "prisma generate --schema=./prisma/schema.prisma",
+    "push": "prisma db push --schema=./prisma/schema.prisma",
+    "migrate:dev": "prisma migrate dev --schema=./prisma/schema.prisma",
+    "seed": "tsx ./prisma/seed.ts",
+    "import:pnud": "tsx ./prisma/import-doc-pnud.ts",
+    "local-pg": "tsx ./src/local-pg.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.4.1",
+    "@tataouine/shared": "*"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.5",
+    "@electric-sql/pglite-socket": "^0.0.10",
+    "prisma": "^6.4.1"
+  }
+}

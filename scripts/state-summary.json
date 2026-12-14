@@ -1,0 +1,438 @@
+{
+  "settings": [
+    {
+      "key": "accessibility",
+      "value": {
+        "enabled": true,
+        "enableSpeech": true,
+        "defaultContrast": "normal",
+        "enableReadingGuide": true
+      }
+    },
+    {
+      "key": "contact",
+      "value": {
+        "fax": "75.862.637",
+        "email": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "phone": "75.862.634 / 75.862.638",
+        "address": {
+          "ar": "مفترق المزطورية 3200، تطاوين",
+          "en": "Déviation Maztouria 3200, Tataouine [Traduction à valider]",
+          "fr": "Déviation Maztouria 3200, Tataouine"
+        },
+        "workingHours": {
+          "ar": "حصص استمرار مصلحة الحالة المدنية: كل يوم سبت 09:00 - 12:00 (بقية الأيام: [À_COMPLÉTER_TATAOUINE_SUD])",
+          "en": "Civil status Saturday shift: 09:00 - 12:00 (Weekdays: [À_COMPLÉTER_TATAOUINE_SUD])",
+          "fr": "Permanence État civil : Samedi 09h00 - 12h00 (Semaine : [À_COMPLÉTER_TATAOUINE_SUD])"
+        }
+      }
+    },
+    {
+      "key": "femmesSpace.charter",
+      "value": {
+        "ar": "ميثاق الفضاء: الأصالة والاحترام، عدم نشر صور أو أرقام دون موافقة، إمكانية إخفاء الاتصال أو حذف الصفحة في أي وقت، ومراجعة بلدية قبل النشر. مصادقة المجلس البلدي: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Space charter: authenticity and respect, no photo or contact published without consent, ability to hide contacts or delete the page at any time, and municipal validation before publication. Municipal council approval: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Charte de l'espace : authenticité et respect, aucune photo ou coordonnée publiée sans accord, possibilité de masquer ses contacts ou de supprimer sa page à tout moment, et validation municipale avant publication. Approbation du conseil municipal : [À_COMPLÉTER_TATAOUINE_SUD]"
+      }
+    },
+    {
+      "key": "femmesSpace.consentText",
+      "value": {
+        "ar": "أوافق صراحة على نشر اسمي أو اسم نشاطي، نبذتي، صوري ومنتجاتي ومعلومات الاتصال التي أختار إظهارها على بوابة بلدية تطاوين الجنوبية. يمكنني إخفاء اتصالاتي أو تعديل صفحتي أو حذفها في أي وقت.",
+        "en": "I expressly consent to the publication of my name or business name, biography, photos, products and the contact details I choose to display on the Tataouine South Municipality portal. I can hide my contacts, edit or delete my page at any time.",
+        "fr": "J'accepte expressément la publication de mon nom ou nom d'activité, de ma biographie, de mes photos, de mes produits et des coordonnées que je choisis d'afficher sur le portail de la Commune de Tataouine Sud. Je peux masquer mes contacts, modifier ou supprimer ma page à tout moment."
+      }
+    },
+    {
+      "key": "femmesSpace.intro",
+      "value": {
+        "ar": "فضاء مخصص للنساء المنتجات ببلدية تطاوين الجنوبية: المنتجات الفلاحية، الصناعات التقليدية، الخياطة والنسيج، الطبخ ومنتجات الأرض. تُنشر الصفحات بعد موافقة الفريق البلدي. معلومات محلية إضافية: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Space dedicated to women entrepreneurs of Tataouine South Municipality: farm produce, traditional crafts, sewing and weaving, cooking and local terroir products. Pages are published after validation by the municipal team. Additional local information: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Espace dédié aux femmes entrepreneures de la Commune de Tataouine Sud : produits agricoles, artisanat traditionnel, couture et tissage, cuisine et produits du terroir. Les pages sont publiées après validation par l'équipe municipale. Informations locales complémentaires : [À_COMPLÉTER_TATAOUINE_SUD]"
+      }
+    },
+    {
+      "key": "femmesSpace.terms",
+      "value": {
+        "ar": "شروط استخدام الفضاء: تقديم معلومات صحيحة، احترام حقوق الآخرين، الموافقة الصريحة على نشر البيانات، وعدم نشر محتوى مخالف للقانون. المراجع القانونية المحلية: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Terms of use: provide accurate information, respect the rights of others, give explicit consent to publish data and do not publish unlawful content. Local legal references: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Conditions d'utilisation : fournir des informations exactes, respecter les droits d'autrui, consentir explicitement à la publication des données et ne pas publier de contenu contraire à la loi. Références juridiques locales : [À_COMPLÉTER_TATAOUINE_SUD]"
+      }
+    },
+    {
+      "key": "general",
+      "value": {
+        "logoUrl": "/api/v1/media/cmxn69bgh0017vn38a5llv3bp/file",
+        "copyright": {
+          "ar": "© 2026 بلدية تطاوين الجنوبية - جميع الحقوق محفوظة",
+          "en": "© 2026 Municipality of Tataouine South — All rights reserved",
+          "fr": "© 2026 Commune de Tataouine Sud — Tous droits réservés"
+        },
+        "portalSubtitle": {
+          "ar": "البوابة الرسمية",
+          "en": "Official Portal",
+          "fr": "Portail Officiel"
+        },
+        "buildingPhotoUrl": "/api/v1/media/cmxnkodwt0000vnjkq9to6vi5/file",
+        "municipalityName": {
+          "ar": "بلدية تطاوين الجنوبية",
+          "en": "Municipality of Tataouine South",
+          "fr": "Commune de Tataouine Sud"
+        },
+        "governorateBanner": {
+          "ar": "الجمهورية التونسية · وزارة الداخلية · ولاية تطاوين · معتمدية تطاوين الجنوبية",
+          "en": "Republic of Tunisia · Ministry of the Interior · Tataouine Governorate · Tataouine South Delegation",
+          "fr": "République Tunisienne · Ministère de l'Intérieur · Gouvernorat de Tataouine · Délégation de Tataouine Sud"
+        }
+      }
+    },
+    {
+      "key": "gis",
+      "value": {
+        "note": "Centroïde approximatif région Tataouine — périmètre communal exact : [À_COMPLÉTER_TATAOUINE_SUD]",
+        "centerLat": 32.9297,
+        "centerLng": 10.4518,
+        "defaultZoom": 13
+      }
+    },
+    {
+      "key": "mobile_app",
+      "value": {
+        "iosUrl": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "version": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "androidUrl": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      }
+    },
+    {
+      "key": "social",
+      "value": {
+        "twitter": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "youtube": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "facebook": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      }
+    }
+  ],
+  "council": [
+    {
+      "id": "cmxn3kos8006vvn28ript7cj8",
+      "fullNameJson": {
+        "ar": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "roleJson": {
+        "ar": "رئيس البلدية / المكلف بالتسيير",
+        "en": "Mayor / Council President",
+        "fr": "Maire / Président de la délégation spéciale"
+      },
+      "commissionJson": {
+        "ar": "المكتب البلدي",
+        "en": "Municipal Board",
+        "fr": "Bureau municipal"
+      },
+      "mandatePeriod": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "photoMediaId": null,
+      "sortOrder": 1,
+      "isActive": true,
+      "translationStatus": "OFFICIAL",
+      "source": null
+    }
+  ],
+  "competitions": [
+    {
+      "id": "cmxn3kosd006wvn2858zcc0bw",
+      "refCode": "CONC-2026-01",
+      "titleJson": {
+        "ar": "مناظرة خارجية نموذجية ([À_COMPLÉTER_TATAOUINE_SUD])",
+        "en": "External competition template ([À_COMPLÉTER_TATAOUINE_SUD])",
+        "fr": "Concours externe modèle ([À_COMPLÉTER_TATAOUINE_SUD])"
+      },
+      "descJson": {
+        "ar": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Space reserved for recruitment notices and external competitions ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "fr": "Espace réservé aux avis de recrutement et concours externes de la Commune de Tataouine Sud ([À_COMPLÉTER_TATAOUINE_SUD])."
+      },
+      "openDate": "2026-12-01T00:00:00.000Z",
+      "closeDate": "2027-01-31T00:00:00.000Z",
+      "attachmentUrl": null,
+      "isActive": true,
+      "status": "PUBLISHED",
+      "translationStatus": "OFFICIAL",
+      "source": null,
+      "createdAt": "2026-12-14T09:55:53.341Z",
+      "updatedAt": "2026-12-14T09:55:53.341Z"
+    }
+  ],
+  "creneaux": [
+    {
+      "id": "cmxno5she000fvn0kcz48tf6k",
+      "quartier": "MASREB",
+      "day": null,
+      "time": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "waste": "NON_RENSEIGNE",
+      "remark": {
+        "ar": "لم يتم العثور على أيام وساعات جمع الفضلات الخاصة بهذا القطاع في الوثائق المصدرية؛ في انتظار تحيين المصلحة الفنية.",
+        "en": "Collection days and times for this sector are not available in the source documents; awaiting update by the technical service.",
+        "fr": "Les jours et horaires de collecte de ce secteur ne figurent pas dans les documents sources ; en attente de mise à jour par le service technique."
+      }
+    },
+    {
+      "id": "cmxno5shy000ivn0kyq44r3h6",
+      "quartier": "DOUIRET",
+      "day": null,
+      "time": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "waste": "NON_RENSEIGNE",
+      "remark": {
+        "ar": "لم يتم العثور على أيام وساعات جمع الفضلات الخاصة بهذا القطاع في الوثائق المصدرية؛ في انتظار تحيين المصلحة الفنية.",
+        "en": "Collection days and times for this sector are not available in the source documents; awaiting update by the technical service.",
+        "fr": "Les jours et horaires de collecte de ce secteur ne figurent pas dans les documents sources ; en attente de mise à jour par le service technique."
+      }
+    },
+    {
+      "id": "cmxno5sif000lvn0k6omvihox",
+      "quartier": "BIR_THLATHINE",
+      "day": null,
+      "time": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "waste": "NON_RENSEIGNE",
+      "remark": {
+        "ar": "لم يتم العثور على أيام وساعات جمع الفضلات الخاصة بهذا القطاع في الوثائق المصدرية؛ في انتظار تحيين المصلحة الفنية.",
+        "en": "Collection days and times for this sector are not available in the source documents; awaiting update by the technical service.",
+        "fr": "Les jours et horaires de collecte de ce secteur ne figurent pas dans les documents sources ; en attente de mise à jour par le service technique."
+      }
+    },
+    {
+      "id": "cmxno5siw000ovn0kkq2ywwon",
+      "quartier": "RAS_EL_OUED",
+      "day": null,
+      "time": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "waste": "NON_RENSEIGNE",
+      "remark": {
+        "ar": "لم يتم العثور على أيام وساعات جمع الفضلات الخاصة بهذا القطاع في الوثائق المصدرية؛ في انتظار تحيين المصلحة الفنية.",
+        "en": "Collection days and times for this sector are not available in the source documents; awaiting update by the technical service.",
+        "fr": "Les jours et horaires de collecte de ce secteur ne figurent pas dans les documents sources ; en attente de mise à jour par le service technique."
+      }
+    },
+    {
+      "id": "cmxno5sjd000rvn0kfstl2161",
+      "quartier": "CHENINI_ANCIENNE",
+      "day": null,
+      "time": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "waste": "NON_RENSEIGNE",
+      "remark": {
+        "ar": "لم يتم العثور على أيام وساعات جمع الفضلات الخاصة بهذا القطاع في الوثائق المصدرية؛ في انتظار تحيين المصلحة الفنية.",
+        "en": "Collection days and times for this sector are not available in the source documents; awaiting update by the technical service.",
+        "fr": "Les jours et horaires de collecte de ce secteur ne figurent pas dans les documents sources ; en attente de mise à jour par le service technique."
+      }
+    },
+    {
+      "id": "cmxno5sju000uvn0kkvogys9x",
+      "quartier": "CHENINI_NOUVELLE",
+      "day": null,
+      "time": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "waste": "NON_RENSEIGNE",
+      "remark": {
+        "ar": "لم يتم العثور على أيام وساعات جمع الفضلات الخاصة بهذا القطاع في الوثائق المصدرية؛ في انتظار تحيين المصلحة الفنية.",
+        "en": "Collection days and times for this sector are not available in the source documents; awaiting update by the technical service.",
+        "fr": "Les jours et horaires de collecte de ce secteur ne figurent pas dans les documents sources ; en attente de mise à jour par le service technique."
+      }
+    },
+    {
+      "id": "cmxno5skb000xvn0kyl7gfso4",
+      "quartier": "TONKET_BENI_BARKA",
+      "day": null,
+      "time": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "waste": "NON_RENSEIGNE",
+      "remark": {
+        "ar": "لم يتم العثور على أيام وساعات جمع الفضلات الخاصة بهذا القطاع في الوثائق المصدرية؛ في انتظار تحيين المصلحة الفنية.",
+        "en": "Collection days and times for this sector are not available in the source documents; awaiting update by the technical service.",
+        "fr": "Les jours et horaires de collecte de ce secteur ne figurent pas dans les documents sources ; en attente de mise à jour par le service technique."
+      }
+    },
+    {
+      "id": "cmxno5sks0010vn0k12x5p1co",
+      "quartier": "KSAR_OULED_DEBBAB",
+      "day": null,
+      "time": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "waste": "NON_RENSEIGNE",
+      "remark": {
+        "ar": "لم يتم العثور على أيام وساعات جمع الفضلات الخاصة بهذا القطاع في الوثائق المصدرية؛ في انتظار تحيين المصلحة الفنية.",
+        "en": "Collection days and times for this sector are not available in the source documents; awaiting update by the technical service.",
+        "fr": "Les jours et horaires de collecte de ce secteur ne figurent pas dans les documents sources ; en attente de mise à jour par le service technique."
+      }
+    }
+  ],
+  "urgences": [
+    {
+      "code": "SONEDE",
+      "phone": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "secondary": null,
+      "hours": {
+        "ar": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "source": null
+    },
+    {
+      "code": "ONAS",
+      "phone": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "secondary": null,
+      "hours": {
+        "ar": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "source": null
+    },
+    {
+      "code": "PROPRETE_MUNICIPALE",
+      "phone": "75.862.634",
+      "secondary": "75.862.638",
+      "hours": {
+        "ar": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "source": "ميزانية 2026/مؤيدات الميزانية.docx"
+    },
+    {
+      "code": "STEG",
+      "phone": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "secondary": null,
+      "hours": {
+        "ar": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "source": null
+    },
+    {
+      "code": "SERVICE_TECHNIQUE",
+      "phone": "75.862.638",
+      "secondary": "75.862.634",
+      "hours": {
+        "ar": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "[À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "[À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "source": "ميزانية 2026/مؤيدات الميزانية.docx"
+    }
+  ],
+  "femmeRubrics": [
+    {
+      "key": "femmesSpace.intro",
+      "value": {
+        "ar": "فضاء مخصص للنساء المنتجات ببلدية تطاوين الجنوبية: المنتجات الفلاحية، الصناعات التقليدية، الخياطة والنسيج، الطبخ ومنتجات الأرض. تُنشر الصفحات بعد موافقة الفريق البلدي. معلومات محلية إضافية: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Space dedicated to women entrepreneurs of Tataouine South Municipality: farm produce, traditional crafts, sewing and weaving, cooking and local terroir products. Pages are published after validation by the municipal team. Additional local information: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Espace dédié aux femmes entrepreneures de la Commune de Tataouine Sud : produits agricoles, artisanat traditionnel, couture et tissage, cuisine et produits du terroir. Les pages sont publiées après validation par l'équipe municipale. Informations locales complémentaires : [À_COMPLÉTER_TATAOUINE_SUD]"
+      }
+    },
+    {
+      "key": "femmesSpace.terms",
+      "value": {
+        "ar": "شروط استخدام الفضاء: تقديم معلومات صحيحة، احترام حقوق الآخرين، الموافقة الصريحة على نشر البيانات، وعدم نشر محتوى مخالف للقانون. المراجع القانونية المحلية: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Terms of use: provide accurate information, respect the rights of others, give explicit consent to publish data and do not publish unlawful content. Local legal references: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Conditions d'utilisation : fournir des informations exactes, respecter les droits d'autrui, consentir explicitement à la publication des données et ne pas publier de contenu contraire à la loi. Références juridiques locales : [À_COMPLÉTER_TATAOUINE_SUD]"
+      }
+    },
+    {
+      "key": "femmesSpace.charter",
+      "value": {
+        "ar": "ميثاق الفضاء: الأصالة والاحترام، عدم نشر صور أو أرقام دون موافقة، إمكانية إخفاء الاتصال أو حذف الصفحة في أي وقت، ومراجعة بلدية قبل النشر. مصادقة المجلس البلدي: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Space charter: authenticity and respect, no photo or contact published without consent, ability to hide contacts or delete the page at any time, and municipal validation before publication. Municipal council approval: [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Charte de l'espace : authenticité et respect, aucune photo ou coordonnée publiée sans accord, possibilité de masquer ses contacts ou de supprimer sa page à tout moment, et validation municipale avant publication. Approbation du conseil municipal : [À_COMPLÉTER_TATAOUINE_SUD]"
+      }
+    },
+    {
+      "key": "femmesSpace.consentText",
+      "value": {
+        "ar": "أوافق صراحة على نشر اسمي أو اسم نشاطي، نبذتي، صوري ومنتجاتي ومعلومات الاتصال التي أختار إظهارها على بوابة بلدية تطاوين الجنوبية. يمكنني إخفاء اتصالاتي أو تعديل صفحتي أو حذفها في أي وقت.",
+        "en": "I expressly consent to the publication of my name or business name, biography, photos, products and the contact details I choose to display on the Tataouine South Municipality portal. I can hide my contacts, edit or delete my page at any time.",
+        "fr": "J'accepte expressément la publication de mon nom ou nom d'activité, de ma biographie, de mes photos, de mes produits et des coordonnées que je choisis d'afficher sur le portail de la Commune de Tataouine Sud. Je peux masquer mes contacts, modifier ou supprimer ma page à tout moment."
+      }
+    }
+  ],
+  "faqIncomplete": [
+    {
+      "slug": "contacts-services-municipaux",
+      "status": "VALIDATED",
+      "answer": {
+        "ar": "تتمثل البيانات المؤكدة في الوثائق المصدرية في:\n• العنوان: مفترق المزطورية 3200، تطاوين؛\n• الهاتف: 75.862.634 / 75.862.638؛\n• الفاكس: 75.862.637.\nأما البريد الإلكتروني وأوقات العمل الإدارية فلم يقع النص عليهما في المصادر المتوفرة ويجب استكمالهما ([À_COMPLÉTER_TATAOUINE_SUD]). يمكن أيضاً استعمال صفحة الاتصال وخدمة الشكاوى بالبوابة.",
+        "en": "The contact details confirmed by the source documents are:\n• address: Déviation Maztouria 3200, Tataouine;\n• telephone: 75.862.634 / 75.862.638;\n• fax: 75.862.637.\nThe email address and administrative opening hours are not stated in the available sources and must be completed ([À_COMPLÉTER_TATAOUINE_SUD]). The portal contact page and complaints service can also be used.",
+        "fr": "Les coordonnées confirmées par les documents sources sont :\n• adresse : Déviation Maztouria 3200, Tataouine ;\n• téléphone : 75.862.634 / 75.862.638 ;\n• fax : 75.862.637.\nL’adresse électronique et les horaires d’ouverture administratifs ne figurent pas dans les sources disponibles et doivent être complétés ([À_COMPLÉTER_TATAOUINE_SUD]). La page contact et le service de réclamations du portail peuvent également être utilisés."
+      }
+    },
+    {
+      "slug": "collecte-jour-horaire",
+      "status": "TO_VALIDATE",
+      "answer": {
+        "ar": "لم يتم العثور في الوثائق المصدرية المتاحة على جدول تفصيلي لأيام وساعات جمع الفضلات حسب الأحياء. لذلك تعرض رزنامة الجمع الحالية الأحياء والقطاعات الواردة في وثائق البلدية مع الإشارة إلى أن الجدول في انتظار الاستكمال ([À_COMPLÉTER_TATAOUINE_SUD]). يُرجى عدم الاعتماد على أي توقيت غير منشور، والاطلاع على صفحة رزنامة الجمع بعد تحيينها من المصلحة الفنية.",
+        "en": "The available source documents do not include a detailed collection-day and time schedule by neighbourhood. The calendar section therefore lists the neighbourhoods and sectors mentioned in municipal documents while clearly indicating that the schedule remains to be completed ([À_COMPLÉTER_TATAOUINE_SUD]). Residents should not rely on unpublished times and should check the calendar page after it is updated by the technical service.",
+        "fr": "Les documents sources disponibles ne contiennent pas de calendrier détaillé des jours et horaires de collecte par quartier. La rubrique calendrier présente donc les quartiers et secteurs cités dans les documents municipaux en signalant que le planning reste à compléter ([À_COMPLÉTER_TATAOUINE_SUD]). Il est conseillé de ne pas se fier à un horaire non publié et de consulter la page du calendrier après sa mise à jour par le service technique."
+      }
+    },
+    {
+      "slug": "missions-services-techniques",
+      "status": "VALIDATED",
+      "answer": {
+        "ar": "بمقتضى قرار التنظيم الهيكلي عدد 07 لسنة 2024، تشتمل المصلحة الفنية على:\n• قسم النظافة والمحيط: نظافة الشوارع والساحات والحدائق، رفع الفضلات المنزلية وفواضل البناء والفضلات التجارية والصناعية، صيانة المناطق الخضراء ومجاري المياه المستعملة؛\n• قسم الأشغال والطرقات والتنوير: صيانة الطرقات البلدية والأرصفة وشبكة التنوير العمومي؛\n• قسم التهيئة والتراخيص العمرانية: دراسة ملفات رخص البناء والتقاسم ومتابعة التهيئة العمرانية؛\n• قسم الورشة والصيانة.\nيمكن الاتصال بالبلدية على الأرقام 75.862.634 / 75.862.638، مع العلم أن الأرقام المباشرة وأوقات عمل الأقسام غير مذكورة في المصادر ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "en": "Under organisational Decision No. 07 of 2024, the technical service includes:\n• the cleanliness and environment unit: cleaning streets, squares and gardens; collecting household waste, construction rubble and commercial/industrial waste; maintaining green spaces and wastewater networks;\n• the works, roads and lighting unit: maintaining municipal roads, pavements and the public lighting network;\n• the planning and urban-permit unit: processing building and subdivision permits and monitoring urban planning;\n• the workshop and maintenance unit.\nThe municipality can be reached on 75.862.634 / 75.862.638; direct service lines and opening hours are not stated in the sources ([À_COMPLÉTER_TATAOUINE_SUD]).",
+        "fr": "Selon la décision d’organisation structurelle n° 07 de 2024, le service technique comprend :\n• le service de la propreté et de l’environnement : propreté des rues, places et jardins, enlèvement des ordures ménagères, déblais de construction et déchets commerciaux et industriels, entretien des espaces verts et des réseaux d’eaux usées ;\n• le service des travaux, de la voirie et de l’éclairage : entretien des routes municipales, des trottoirs et du réseau d’éclairage public ;\n• le service de l’aménagement et des autorisations d’urbanisme : instruction des permis de bâtir et des lotissements, suivi de l’urbanisme ;\n• le service de l’atelier et de la maintenance.\nLa municipalité est joignable au 75.862.634 / 75.862.638 ; les lignes directes et horaires des services ne figurent pas dans les sources ([À_COMPLÉTER_TATAOUINE_SUD])."
+      }
+    }
+  ],
+  "portfolios": [
+    {
+      "id": "cmxnr38th0066vn6oeveq4a0j",
+      "slug": "demo-produits-terroir",
+      "status": "PUBLISHED",
+      "isDemo": true,
+      "zone": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "bio": {
+        "ar": "صفحة تجريبية لعرض شكل فضاء المرأة المنتجة. البيانات ليست حقيقية وقابلة للحذف بنقرة واحدة. [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Demo page illustrating how the Women Entrepreneurs space works. Data is not real and can be deleted in one click. [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Page de démonstration illustrant le fonctionnement de l'Espace Femmes Entrepreneures. Les données ne sont pas réelles et sont supprimables en un clic. [À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "produits": [
+        {
+          "name": {
+            "ar": "منتج تجريبي",
+            "en": "Demo product",
+            "fr": "Produit démo"
+          },
+          "price": "[À_COMPLÉTER_TATAOUINE_SUD]"
+        }
+      ]
+    },
+    {
+      "id": "cmxnr38ru005wvn6ow5c0ixpi",
+      "slug": "demo-atelier-couture",
+      "status": "PUBLISHED",
+      "isDemo": true,
+      "zone": "[À_COMPLÉTER_TATAOUINE_SUD]",
+      "bio": {
+        "ar": "صفحة تجريبية لعرض شكل فضاء المرأة المنتجة. البيانات ليست حقيقية وقابلة للحذف بنقرة واحدة. [À_COMPLÉTER_TATAOUINE_SUD]",
+        "en": "Demo page illustrating how the Women Entrepreneurs space works. Data is not real and can be deleted in one click. [À_COMPLÉTER_TATAOUINE_SUD]",
+        "fr": "Page de démonstration illustrant le fonctionnement de l'Espace Femmes Entrepreneures. Les données ne sont pas réelles et sont supprimables en un clic. [À_COMPLÉTER_TATAOUINE_SUD]"
+      },
+      "produits": [
+        {
+          "name": {
+            "ar": "منتج تجريبي 1",
+            "en": "Demo product 1",
+            "fr": "Produit démo 1"
+          },
+          "price": "[À_COMPLÉTER_TATAOUINE_SUD]"
+        },
+        {
+          "name": {
+            "ar": "منتج تجريبي 2",
+            "en": "Demo product 2",
+            "fr": "Produit démo 2"
+          },
+          "price": "[À_COMPLÉTER_TATAOUINE_SUD]"
+        }
+      ]
+    }
+  ]
+}

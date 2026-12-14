@@ -1,0 +1,2924 @@
+
+> @tataouine/web@1.0.0 dev
+> next dev -p 3000
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3000
+   - Network:      http://10.229.245.107:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.8s
+ ✓ Compiled /middleware in 205ms (115 modules)
+ ○ Compiling /[locale] ...
+ ✓ Compiled /[locale] in 1924ms (834 modules)
+ GET /fr 200 in 3699ms
+ GET /ar 200 in 264ms
+ ○ Compiling /[locale]/femmes ...
+ ✓ Compiled /[locale]/femmes in 2.2s (876 modules)
+ GET /ar/femmes 200 in 3646ms
+ ○ Compiling /[locale]/citizen/femmes ...
+ ✓ Compiled /[locale]/citizen/femmes in 1623ms (910 modules)
+ GET /ar/citizen/femmes 200 in 2899ms
+ GET /en/municipality/projects/pai 200 in 3144ms
+ GET /en 200 in 248ms
+ GET /en/femmes 200 in 89ms
+ ○ Compiling /[locale]/admin ...
+ ✓ Compiled /[locale]/admin in 728ms (1083 modules)
+ GET /en/admin 200 in 1887ms
+ ○ Compiling /api/revalidate ...
+ ✓ Compiled /api/revalidate in 1047ms (1112 modules)
+ POST /api/revalidate 200 in 1238ms
+ GET /en/admin 200 in 429ms
+Failed to proxy http://127.0.0.1:4000/api/v1/femmes/admin/stats Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/femmes/admin/portfolios Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/femmes/admin/signalements Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/femmes/admin/categories Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1025ms (1461 modules)
+ GET /en/admin 200 in 1381ms
+ GET /en/admin 200 in 252ms
+ GET /en/femmes 200 in 191ms
+ ○ Compiling /[locale]/femmes/[slug] ...
+ ✓ Compiled /[locale]/femmes/[slug] in 1457ms (1488 modules)
+ GET /en/femmes/demo-produits-terroir 200 in 2979ms
+ GET /fr 200 in 505ms
+ GET /en/femmes 200 in 190ms
+ GET /ar 200 in 269ms
+ ○ Compiling /[locale]/contact ...
+ ✓ Compiled /[locale]/contact in 1186ms (1497 modules)
+ GET /fr/contact 200 in 2631ms
+ GET /ar/contact 200 in 152ms
+ ○ Compiling /[locale]/services/waste-calendar ...
+ ✓ Compiled /[locale]/services/waste-calendar in 1708ms (1516 modules)
+ GET /fr/services/waste-calendar 200 in 3158ms
+ GET /ar/services/waste-calendar 200 in 163ms
+ ○ Compiling /[locale]/services/emergency-numbers ...
+ ✓ Compiled /[locale]/services/emergency-numbers in 1094ms (1529 modules)
+ GET /fr/services/emergency-numbers 200 in 2411ms
+ GET /ar/services/emergency-numbers 200 in 201ms
+ ○ Compiling /[locale]/services/external-competitions ...
+ ✓ Compiled /[locale]/services/external-competitions in 1091ms (1533 modules)
+ GET /fr/services/external-competitions 200 in 2694ms
+ ○ Compiling /[locale]/faq ...
+ ✓ Compiled /[locale]/faq in 1866ms (1561 modules)
+ GET /en/femmes 200 in 279ms
+ GET /fr/faq 200 in 3421ms
+ GET /ar/faq 200 in 163ms
+ ○ Compiling /[locale]/news ...
+ ✓ Compiled /[locale]/news in 1225ms (1564 modules)
+ GET /en/femmes 200 in 207ms
+ GET /fr/news 200 in 2647ms
+ ○ Compiling /[locale]/agenda ...
+ ✓ Compiled /[locale]/agenda in 1555ms (1553 modules)
+ GET /en/femmes/demo-atelier-couture 200 in 1420ms
+ GET /fr/agenda 200 in 3048ms
+ GET /fr/femmes 200 in 175ms
+ GET /ar/femmes 200 in 187ms
+ ○ Compiling /[locale]/municipality/council/members ...
+ ✓ Compiled /[locale]/municipality/council/members in 1365ms (1557 modules)
+ GET /fr/municipality/council/members 200 in 2532ms
+ ○ Compiling /[locale]/municipality/presentation/[slug] ...
+ ✓ Compiled /[locale]/municipality/presentation/[slug] in 1326ms (1562 modules)
+ GET /fr/municipality/presentation/history 200 in 2565ms
+ GET /fr/municipality/presentation/location 200 in 175ms
+ GET /fr/municipality/presentation/key-figures 200 in 175ms
+ GET /fr/municipality/projects/pai 200 in 173ms
+ ○ Compiling /[locale]/municipality/finance/[slug] ...
+ ✓ Compiled /[locale]/municipality/finance/[slug] in 1530ms (1564 modules)
+ GET /fr/municipality/finance/budget 200 in 2807ms
+ ○ Compiling /[locale]/services/gis ...
+ ✓ Compiled /[locale]/services/gis in 1900ms (1551 modules)
+ GET /fr/services/gis 200 in 3315ms
+ GET /ar/femmes/demo-atelier-couture 200 in 165ms
+ GET /ar/femmes 200 in 101ms
+ GET /ar/femmes/demo-atelier-couture 200 in 69ms
+ GET /ar/municipality/projects/contracts-dashboard 200 in 91ms
+ GET /ar/agenda 200 in 89ms
+ GET /ar 200 in 188ms
+ GET /ar/municipality/presentation/history 200 in 93ms
+ GET /ar/municipality/presentation/visit 200 in 101ms
+ GET /ar/municipality/presentation/key-figures 200 in 76ms
+ GET /ar/municipality/presentation/buildings 200 in 99ms
+ GET /ar/municipality/presentation/location 200 in 63ms
+ GET /ar/municipality/presentation/economy 200 in 87ms
+ GET /ar/municipality/presentation/creation 200 in 88ms
+ GET /fr 200 in 312ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 264ms
+ GET /ar/agenda 200 in 79ms
+ GET /fr 200 in 188ms
+ ○ Compiling /[locale]/news/announcements ...
+ ✓ Compiled /[locale]/news/announcements in 1110ms (1379 modules)
+ GET /fr/news/announcements 200 in 2500ms
+ GET /fr 200 in 194ms
+ GET /ar 200 in 190ms
+ GET /fr 200 in 197ms
+ GET /ar 200 in 199ms
+ ○ Compiling /[locale]/news/decisions ...
+ ✓ Compiled /[locale]/news/decisions in 955ms (1284 modules)
+ GET /ar/news/decisions 200 in 2178ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ GET /ar/news/decisions 200 in 342ms
+ GET /ar 200 in 362ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ GET /ar/news/decisions 200 in 229ms
+ GET /ar 200 in 263ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ GET /ar/news/decisions 200 in 510ms
+ GET /ar 200 in 544ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 361ms
+ GET /ar 200 in 406ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ GET /ar/news/decisions 200 in 2003ms
+ GET /ar 500 in 2367ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 549ms
+ GET /ar 500 in 688ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 520ms
+ GET /ar 500 in 613ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 826ms
+ GET /ar/news/decisions 200 in 127ms
+ GET /ar 500 in 890ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 887ms
+ GET /ar/news/decisions 200 in 250ms
+ GET /ar 500 in 841ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 761ms
+ GET /ar/news/decisions 200 in 162ms
+ GET /ar 500 in 725ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 847ms
+ GET /ar/news/decisions 200 in 274ms
+ GET /ar 500 in 831ms
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar 500 in 335ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 382ms
+ GET /ar 500 in 709ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 816ms
+ GET /ar/news/decisions 200 in 140ms
+ GET /ar 500 in 872ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 386ms
+ GET /ar 500 in 428ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 1142ms
+ GET /ar/news/decisions 200 in 201ms
+ GET /ar 500 in 1239ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 700ms
+ GET /ar/news/decisions 200 in 182ms
+ GET /ar 500 in 892ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/app/[locale]/contact/page.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 410ms
+ GET /ar 500 in 499ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 342ms
+ GET /ar 500 in 384ms
+ ⨯ ./src/components/femmes/OwnerPortfolioManager.tsx
+Error:   [31mx[0m Expected '</', got '{'
+      ,-[[36;1;4mC:\Users\User1\Desktop\tataouine\apps\web\src\components\femmes\OwnerPortfolioManager.tsx[0m:1753:1]
+ [2m1750[0m |                             <div className="text-[11px] text-slate-500">
+ [2m1751[0m |                               {product.priceLabel && !isPlaceholder(product.priceLabel)
+ [2m1752[0m |                                 ? product.priceLabel
+ [2m1753[0m |                               {product.isActive === false ? ' · ' + labels.visible + ' ✗' : ''}
+      : [35;1m                              ^[0m
+ [2m1754[0m |                             </div>
+ [2m1755[0m |                           </div>
+ [2m1756[0m |                           <button
+      `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/femmes/OwnerPortfolioManager.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 490ms
+ GET /ar 500 in 533ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 657ms
+ GET /ar/news/decisions 200 in 340ms
+ GET /ar 500 in 992ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 349ms
+ GET /ar 500 in 398ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 847ms
+ GET /ar/news/decisions 200 in 155ms
+ GET /ar 500 in 905ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 760ms
+ GET /ar/news/decisions 200 in 152ms
+ GET /ar 500 in 881ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 335ms
+ GET /ar 500 in 372ms
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar 500 in 293ms
+ GET /ar/news/decisions 200 in 144ms
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar 500 in 313ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 363ms
+ GET /ar 500 in 416ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 656ms
+ GET /ar/news/decisions 200 in 177ms
+ GET /ar 500 in 739ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /ar/news/decisions 200 in 682ms
+ GET /ar/news/decisions 200 in 136ms
+ GET /ar 500 in 632ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 315ms
+ GET /ar 500 in 355ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 328ms
+ GET /ar 500 in 364ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 348ms
+ GET /ar 500 in 383ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/PortalFooter.tsx
+./src/app/[locale]/layout.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 329ms
+ GET /ar 500 in 361ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/CmsBlockRenderer.tsx
+./src/app/[locale]/page.tsx
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ GET /ar/news/decisions 200 in 615ms
+ GET /ar 500 in 726ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/CmsBlockRenderer.tsx
+./src/app/[locale]/page.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ TypeError: (0 , _tataouine_shared__WEBPACK_IMPORTED_MODULE_0__.stripPlaceholderText) is not a function
+    at cleanPublicText (src\lib\ter.ts:16:30)
+    at SpacesAndMobileBanner (src\components\portal\SpacesAndMobileBanner.tsx:23:39)
+  14 |   if (value === null || value === undefined) return '';
+  15 |   if (typeof value !== 'string') return '';
+> 16 |   return stripPlaceholderText(value).trim();
+     |                              ^
+  17 | }
+  18 |
+  19 | export function hasUsablePhone(phone: unknown): boolean { {
+  digest: '1688612848'
+}
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/CmsBlockRenderer.tsx
+./src/app/[locale]/page.tsx
+ GET /ar/news/decisions 200 in 1063ms
+ GET /ar/news/decisions 200 in 159ms
+ GET /ar 500 in 1103ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/CmsBlockRenderer.tsx
+./src/app/[locale]/page.tsx
+ GET /ar/news/decisions 200 in 609ms
+ GET /ar 200 in 740ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/CmsBlockRenderer.tsx
+./src/app/[locale]/page.tsx
+ GET /ar/news/decisions 200 in 306ms
+ GET /ar 200 in 329ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+
+./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/portal/CmsBlockRenderer.tsx
+./src/app/[locale]/page.tsx
+ GET /ar/news/decisions 200 in 321ms
+ GET /ar 200 in 346ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+ GET /ar/news/decisions 200 in 351ms
+ GET /ar 200 in 386ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+ GET /ar/news/decisions 200 in 241ms
+ GET /ar 200 in 264ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/femmes/FemmesDirectory.tsx
+ GET /ar/news/decisions 200 in 246ms
+ GET /ar 200 in 266ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ GET /ar/news/decisions 200 in 524ms
+ GET /ar 200 in 661ms
+ GET /ar/news/decisions 200 in 230ms
+ GET /ar 200 in 281ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ GET /ar/news/decisions 200 in 596ms
+ GET /ar 200 in 709ms
+ GET /ar/news/decisions 200 in 276ms
+ GET /ar 200 in 324ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ GET /ar/news/decisions 200 in 687ms
+ GET /ar/news/decisions 200 in 281ms
+ GET /ar 200 in 829ms
+ GET /ar 200 in 327ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ GET /ar/news/decisions 200 in 528ms
+ GET /ar/news/decisions 200 in 285ms
+ GET /ar 200 in 857ms
+ GET /ar 200 in 318ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ GET /ar/news/decisions 200 in 527ms
+ GET /ar/news/decisions 200 in 262ms
+ GET /ar 200 in 699ms
+ GET /ar 200 in 300ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ ○ Compiling /[locale]/admin ...
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ GET /fr/admin 200 in 3122ms
+ GET /ar/news/decisions 200 in 534ms
+ GET /ar 200 in 604ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 1345ms
+ GET /favicon.ico 404 in 1117ms
+ ⚠ ./src/lib/ter.ts
+Attempted import error: 'stripPlaceholderText' is not exported from '@tataouine/shared' (imported as 'stripPlaceholderText').
+
+Import trace for requested module:
+./src/lib/ter.ts
+./src/components/templates/WasteCalendarView.tsx
+ GET /fr/citizen/login 200 in 2946ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 277ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ GET /ar 200 in 436ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ GET /ar 200 in 348ms
+ ✓ Compiled /[locale]/citizen/login in 414ms (621 modules)
+ ✓ Compiled in 392ms (621 modules)
+ GET /fr/citizen/login 200 in 1000ms
+ GET /ar/news/decisions 200 in 1003ms
+ GET /fr/citizen/login 200 in 492ms
+ GET /ar/news/decisions 200 in 504ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 1436ms
+ GET /ar 200 in 958ms
+ GET /favicon.ico 404 in 459ms
+ ○ Compiling /[locale]/femmes ...
+ ✓ Compiled /[locale]/femmes in 1112ms (771 modules)
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ GET /ar/femmes 200 in 1391ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ GET /ar/femmes 200 in 176ms
+ GET /fr/citizen/login 200 in 536ms
+ GET /ar/femmes 200 in 526ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 1100ms
+ GET /favicon.ico 404 in 646ms
+ ✓ Compiled in 3.1s (1390 modules)
+ GET /ar/femmes 200 in 884ms
+ GET /fr/citizen/login 200 in 887ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 1634ms
+ GET /favicon.ico 404 in 736ms
+ ○ Compiling /[locale]/femmes/[slug] ...
+ ✓ Compiled /[locale]/femmes/[slug] in 1267ms (785 modules)
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ GET /ar/femmes/demo-produits-terroir 200 in 1505ms
+ GET /fr/citizen/login 200 in 2776ms
+ GET /ar/femmes/demo-produits-terroir 200 in 2963ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 3733ms
+ GET /favicon.ico 404 in 888ms
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:4000
+      at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 4000
+  }
+}
+ GET /ar 200 in 248ms
+ ✓ Compiled in 312ms (621 modules)
+ GET /fr/citizen/login 200 in 444ms
+ GET /ar/femmes/demo-produits-terroir 200 in 446ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 946ms
+ GET /favicon.ico 404 in 643ms
+ ✓ Compiled in 1682ms (1400 modules)
+ GET /fr/citizen/login 200 in 651ms
+ GET /ar/femmes/demo-produits-terroir 200 in 671ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 960ms
+ GET /favicon.ico 404 in 312ms
+ ✓ Compiled in 614ms (621 modules)
+ ✓ Compiled in 347ms (621 modules)
+ GET /fr/citizen/login 200 in 1139ms
+ GET /ar/femmes/demo-produits-terroir 200 in 1243ms
+ GET /fr/citizen/login 200 in 1600ms
+ GET /ar/femmes/demo-produits-terroir 200 in 1697ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 2703ms
+ GET /ar 200 in 1993ms
+ GET /favicon.ico 404 in 309ms
+ ✓ Compiled in 1301ms (1400 modules)
+ GET /fr/citizen/login 200 in 658ms
+ GET /ar/femmes/demo-produits-terroir 200 in 664ms
+ GET /ar 200 in 906ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 426ms
+ ✓ Compiled in 993ms (1400 modules)
+ GET /ar/femmes/demo-produits-terroir 200 in 672ms
+ GET /fr/citizen/login 200 in 677ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 1008ms
+ GET /favicon.ico 404 in 345ms
+ ✓ Compiled in 341ms (621 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1143ms (1391 modules)
+ GET /ar/femmes/demo-produits-terroir 404 in 1321ms
+ GET /fr/citizen/login 404 in 1326ms
+ GET /ar 404 in 1322ms
+ GET /fr/citizen/login 200 in 403ms
+ GET /ar/femmes/demo-produits-terroir 200 in 433ms
+ GET /ar 200 in 1216ms
+ GET /fr/citizen/login 200 in 1113ms
+ GET /ar/femmes/demo-produits-terroir 200 in 1128ms
+ GET /ar 200 in 1196ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 632ms
+ GET /favicon.ico 404 in 401ms
+ ✓ Compiled in 348ms (625 modules)
+ ✓ Compiled in 297ms (625 modules)
+ GET /fr/citizen/login 200 in 910ms
+ GET /ar/femmes/demo-produits-terroir 200 in 911ms
+ GET /fr/citizen/login 200 in 415ms
+ GET /ar/femmes/demo-produits-terroir 200 in 424ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 1371ms
+ GET /ar 200 in 829ms
+ GET /favicon.ico 404 in 431ms
+ ✓ Compiled in 1111ms (1405 modules)
+ GET /fr/citizen/login 200 in 503ms
+ GET /ar/femmes/demo-produits-terroir 200 in 508ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 796ms
+ GET /favicon.ico 404 in 270ms
+ ✓ Compiled in 269ms (625 modules)
+ GET /fr/citizen/login 200 in 351ms
+ GET /ar/femmes/demo-produits-terroir 200 in 357ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 568ms
+ GET /favicon.ico 404 in 226ms
+ ✓ Compiled in 255ms (625 modules)
+ GET /fr/citizen/login 200 in 356ms
+ GET /ar/femmes/demo-produits-terroir 200 in 363ms
+ GET /ar 200 in 412ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 191ms
+ ✓ Compiled in 371ms (625 modules)
+ ✓ Compiled in 379ms (625 modules)
+ GET /fr/citizen/login 200 in 726ms
+ GET /ar/femmes/demo-produits-terroir 200 in 730ms
+ GET /ar/femmes/demo-produits-terroir 200 in 377ms
+ GET /fr/citizen/login 200 in 381ms
+ GET /ar 200 in 1092ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 731ms
+ GET /favicon.ico 404 in 332ms
+ ✓ Compiled in 264ms (625 modules)
+ GET /fr/citizen/login 200 in 383ms
+ GET /ar/femmes/demo-produits-terroir 200 in 384ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /ar 200 in 779ms
+ GET /favicon.ico 404 in 371ms
+ GET /ar 200 in 149ms
+ GET /ar 200 in 147ms
+ GET /ar 200 in 131ms
+ GET /ar/admin 200 in 84ms
+ ○ Compiling /api/revalidate ...
+ ✓ Compiled /api/revalidate in 723ms (804 modules)
+ POST /api/revalidate 200 in 894ms
+ POST /api/revalidate 200 in 29ms
+ POST /api/revalidate 200 in 24ms
+ POST /api/revalidate 200 in 24ms
+ POST /api/revalidate 200 in 36ms
+ GET /ar 200 in 326ms
+ ○ Compiling /[locale]/agenda ...
+ ✓ Compiled /[locale]/agenda in 804ms (784 modules)
+ GET /ar/agenda 200 in 1262ms
+ GET /fr/citizen/login 200 in 429ms
+ GET /ar/femmes/demo-produits-terroir 200 in 429ms
+ GET /ar/agenda 200 in 392ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 836ms
+ ○ Compiling /[locale]/municipality/projects/[slug] ...
+ ✓ Compiled /[locale]/municipality/projects/[slug] in 935ms (696 modules)
+ GET /ar/municipality/projects/pai 200 in 1212ms
+ GET /fr/citizen/login 200 in 357ms
+ GET /ar/femmes/demo-produits-terroir 200 in 359ms
+ GET /ar/municipality/projects/pai 200 in 340ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 544ms
+ ✓ Compiled /[locale]/municipality/finance/[slug] in 346ms (698 modules)
+ GET /ar/municipality/finance/budget 200 in 517ms
+ GET /fr/citizen/login 200 in 444ms
+ GET /ar/femmes/demo-produits-terroir 200 in 451ms
+ GET /ar/municipality/finance/budget 200 in 412ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 426ms
+ GET /ar/femmes 200 in 10449ms
+ ✓ Compiled /api/revalidate in 358ms (721 modules)
+ POST /api/revalidate 200 in 569ms
+ POST /api/revalidate 200 in 25ms
+ POST /api/revalidate 200 in 28ms
+ POST /api/revalidate 200 in 24ms
+ POST /api/revalidate 200 in 24ms
+ POST /api/revalidate 200 in 24ms
+ ✓ Compiled /[locale]/admin in 481ms (816 modules)
+ GET /ar/admin 200 in 761ms
+ POST /api/revalidate 200 in 27ms
+ POST /api/revalidate 200 in 25ms
+ POST /api/revalidate 200 in 24ms
+Failed to proxy http://127.0.0.1:4000/api/v1/collecte/quartiers?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/collecte/creneaux?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/collecte/quartiers?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/collecte/alertes?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/collecte/creneaux?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/collecte/alertes?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1572ms (1538 modules)
+ GET /ar/admin 200 in 673ms
+ GET /ar/femmes/demo-produits-terroir 200 in 679ms
+ GET /fr/citizen/login 200 in 682ms
+ ⨯ TypeError: Cannot read properties of undefined (reading 'title')
+    at TerQuickLinks (src\components\portal\TerQuickLinks.tsx:119:85)
+  117 |       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+  118 |         <div>
+> 119 |           <h2 className="text-xl sm:text-2xl font-extrabold text-[#02346D]">{labels.title}</h2>
+      |                                                                                     ^
+  120 |           <p className="text-xs sm:text-sm text-slate-500 mt-1">{labels.subtitle}</p>
+  121 |         </div>
+  122 |       </div> {
+  digest: '2899793299'
+}
+ GET /favicon.ico 404 in 325ms
+Failed to proxy http://127.0.0.1:4000/api/v1/urgences?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/urgences?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/faq/categories?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/faq/items?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/faq/categories?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/faq/items?all=true Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/news?limit=50 Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/news?limit=50 Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/agenda Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/agenda Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/pages/home Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Failed to proxy http://127.0.0.1:4000/api/v1/pages/home Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+Error: connect ECONNREFUSED 127.0.0.1:4000
+    at <unknown> (Error: connect ECONNREFUSED 127.0.0.1:4000) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4000
+}
+ POST /api/revalidate 200 in 56ms
+ POST /api/revalidate 200 in 30ms
+ POST /api/revalidate 200 in 25ms
+ POST /api/revalidate 200 in 29ms
+ POST /api/revalidate 200 in 28ms
+ POST /api/revalidate 200 in 27ms
+ POST /api/revalidate 200 in 26ms
+ POST /api/revalidate 200 in 26ms
+ POST /api/revalidate 200 in 27ms
+ GET /fr 200 in 466ms
